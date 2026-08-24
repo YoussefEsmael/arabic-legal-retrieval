@@ -31,8 +31,7 @@ ollama==0.6.2
 # agent orchestration
 langgraph==1.2.10
 
-# ui + reporting
-streamlit==1.60.0
+# reporting
 tqdm==4.70.0
 tabulate==0.10.0
 

@@ -22,7 +22,6 @@ dependencies = [
     "tqdm>=4.66",
     "ollama>=0.3",
     "langgraph>=0.2",
-    "streamlit>=1.30",
     "tabulate>=0.9",
     "fastapi>=0.115",
     "uvicorn[standard]>=0.30",

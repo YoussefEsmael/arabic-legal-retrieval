@@ -158,20 +158,49 @@ pytest -q
 
 Tests need no GPU, no network and no corpus — 331 of them.
 
-To build the pipeline from scratch (indexing is ~2 hours on a GTX 1660 Ti; everything
-else runs in minutes):
+### The demo
 
-```bash
-python scripts/01_ingest.py && python scripts/02_chunk.py --strategy both && python scripts/03_index.py --strategy both
-```
-
-To serve it:
+One HTTP service, no notebook and no Streamlit: a FastAPI app that streams the
+citations before the prose, because the citations are the part worth trusting.
 
 ```bash
 docker compose up --build
 ```
 
-Full instructions, the HTTP API, and the latency numbers are in
+Or against a local checkout with indexes already built:
+
+```bash
+uvicorn arabic_legal_rag.api.app:app --port 8000
+```
+
+Then open `http://localhost:8000`. `/readyz` stays false through a ~45s model
+warm-up; the page ships four example questions, each verified to clear the
+confidence gate by `scripts/27_verify_demo_examples.py`.
+
+What a query actually looks like — `ما هي عقوبة السرقة بالإكراه؟` (*what is the
+penalty for robbery with force?*):
+
+| the user sees | median |
+|---|---|
+| the 5 cited articles | 6.6s |
+| first words of the answer | 13.1s |
+| complete answer | 28.2s |
+
+It retrieves Penal Code **article 314** at rank 1 (rerank `+4.97`, dense `0.700`,
+BM25 `22.28` — the UI shows all three). Rank 2 is the *same article 314* from a
+superseded edition of the same code, which is the edition problem
+([docs/findings.md](docs/findings.md#the-corpus-contains-amended-editions-and-the-eval-was-rewarding-repealed-law))
+visible in a single screen: the current text says `السجن المشدد`, the repealed one
+says `الأشغال الشاقة`.
+
+Building the pipeline from scratch takes ~2 hours on a GTX 1660 Ti, almost all of it
+indexing:
+
+```bash
+python scripts/01_ingest.py && python scripts/02_chunk.py --strategy both && python scripts/03_index.py --strategy both
+```
+
+Full instructions, the HTTP API surface and the latency breakdown are in
 [docs/deployment.md](docs/deployment.md).
 
 ---
@@ -204,8 +233,7 @@ src/arabic_legal_rag/
     metrics.py       recall, MRR, nDCG, coverage, budget-matched recall
     significance.py  bootstrap CIs + paired tests
     judge.py         faithfulness + validation of the judge itself
-scripts/             01–26, the pipeline and every experiment, in order
-app/                 Streamlit UI (alternative to the FastAPI one)
+scripts/             01–27, the pipeline and every experiment, in order
 tests/               331 tests, no GPU or network required
 reports/             generated markdown — regenerate, don't hand-edit
 results/             raw JSON per run, full config + ground-truth fingerprint embedded

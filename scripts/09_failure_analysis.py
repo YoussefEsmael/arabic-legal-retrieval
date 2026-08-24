@@ -27,6 +27,7 @@ from collections import Counter, defaultdict
 from arabic_legal_rag import config as C
 from arabic_legal_rag.arabic import normalize_aggressive
 from arabic_legal_rag.evaluation.dataset import read_eval_set
+from arabic_legal_rag.evaluation.runner import eval_fingerprint
 
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -68,14 +69,36 @@ def outranked_by(gold, top: dict) -> str:
     return "the same article, a different chunk of it"
 
 
-def load_runs() -> dict[str, dict]:
+def load_runs(expected_fingerprint: str | None = None) -> dict[str, dict]:
+    """Saved runs, excluding any scored against different ground truth.
+
+    The same guard ``10_significance.py`` applies, and for the same reason: the
+    "another configuration ranks this first" tables below compare runs to each
+    other, so mixing in a run scored on a different labelling silently reports
+    a difference in *gold* as a difference in *retrieval*.
+
+    This script did not have the check while the significance script did, which
+    is its own lesson — a guard is only as good as the number of places that
+    apply it.
+    """
     runs = {}
     for path in sorted(C.RESULTS_DIR.glob("*.json")):
         if path.name in SKIP:
             continue
-        data = json.loads(path.read_text(encoding="utf-8"))
-        if "per_question" in data:
-            runs[data["name"]] = data
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        if not isinstance(data, dict) or "per_question" not in data:
+            continue
+        fp = data.get("eval_fingerprint")
+        if expected_fingerprint and fp != expected_fingerprint:
+            why = (f"fingerprint {fp[:8]}" if fp
+                   else "no fingerprint — predates ground-truth tracking")
+            print(f"  skipping `{data['name']}` — scored on "
+                  f"{data.get('eval_set') or 'an unrecorded eval set'} ({why})")
+            continue
+        runs[data["name"]] = data
     return runs
 
 
@@ -88,14 +111,15 @@ def main() -> None:
     args = ap.parse_args()
 
     SHIPPED = args.run
-    runs = load_runs()
+    questions = {q.qid: q for q in read_eval_set(C.EVAL_DIR / args.eval_set)}
+    runs = load_runs(eval_fingerprint(list(questions.values())))
     if SHIPPED not in runs:
         raise SystemExit(
-            f"no saved run named {SHIPPED!r} — run scripts/05_run_eval.py first "
-            f"(have: {', '.join(sorted(runs))})"
+            f"no saved run named {SHIPPED!r} scored on {args.eval_set} — "
+            f"run scripts/05_run_eval.py first "
+            f"(have: {', '.join(sorted(runs)) or 'none'})"
         )
 
-    questions = {q.qid: q for q in read_eval_set(C.EVAL_DIR / args.eval_set)}
     by_run: dict[str, dict[str, dict]] = {
         name: {r["qid"]: r for r in data["per_question"]} for name, data in runs.items()
     }

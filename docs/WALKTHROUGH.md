@@ -238,7 +238,7 @@ Four ideas, all reasonable, all measured, all rejected:
 | cheapest useful thing | BM25 alone, 0.391 recall@1 in 7 ms |
 | guardrail | 95.4% sensitivity / 100% specificity, 42 negatives |
 | faithfulness | 0.845 mean, 56% fully grounded |
-| latency | 2.2s retrieval, 16.1s to a complete answer (GPU) |
+| latency | 6.6s to citations, 13.1s to first word, 28.2s complete (GPU, 3B generator) |
 | tests | 331, no GPU or network |
 
 ---

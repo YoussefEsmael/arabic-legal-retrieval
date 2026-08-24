@@ -75,13 +75,13 @@ The cheapest available wins: the answer *is* reachable with machinery already bu
 |---|---|---|---|
 | `dq_001` | lookup | 2 | `ablation_bm25_only`, `ablation_hybrid_only`, `baseline` |
 | `dq_008` | lookup | 2 | `ablation_bm25_only`, `improved_gate` |
-| `dq_009` | lookup | 2 | `ablation_article_chunk_only`, `ablation_article_hybrid_norerank`, `demo`, `improved`, `improved_contextual`, `improved_gate`, `improved_namaa`, `improved_score_only` |
+| `dq_009` | lookup | 2 | `ablation_article_chunk_only`, `ablation_article_hybrid_norerank`, `demo`, `improved`, `improved_contextual`, `improved_gate`, `improved_score_only` |
 | `dq_017` | lookup | 2 | `ablation_hybrid_only` |
-| `dq_034` | lookup | 3 | `ablation_hybrid_only`, `improved_namaa` |
+| `dq_034` | lookup | 3 | `ablation_hybrid_only` |
 | `dq_051` | natural | 3 | `ablation_hybrid_only`, `baseline` |
 | `dq_054` | natural | 3 | `ablation_hybrid_only` |
 | `dq_057` | natural | 4 | `improved_contextual` |
-| `dq_066` | natural | 2 | `ablation_article_chunk_only`, `baseline`, `improved`, `improved_contextual`, `improved_gate`, `improved_namaa` |
+| `dq_066` | natural | 2 | `ablation_article_chunk_only`, `baseline`, `improved`, `improved_contextual`, `improved_gate` |
 | `dq_069` | natural | 4 | `improved_contextual` |
 | `dq_072` | natural | 3 | `ablation_hybrid_only` |
 | `dq_080` | natural | 2 | `ablation_bm25_only`, `ablation_hybrid_only`, `baseline`, `improved_hyde` |
@@ -92,7 +92,6 @@ The cheapest available wins: the answer *is* reachable with machinery already bu
 | `dq_106` | natural | miss | `ablation_hybrid_only` |
 | `dq_110` | natural | 2 | `ablation_bm25_only`, `ablation_hybrid_only`, `baseline` |
 | `dq_111` | natural | 4 | `ablation_hybrid_only` |
-| `dq_112` | natural | 5 | `improved_namaa` |
 | `dq_115` | natural | 2 | `demo` |
 | `dq_130` | natural | 2 | `baseline` |
 | `dq_131` | natural | 2 | `ablation_bm25_only`, `improved_contextual` |

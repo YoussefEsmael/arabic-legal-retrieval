@@ -37,6 +37,14 @@ Interactive use, including the guardrail regression battery:
 python scripts/08_chat.py --smoke -v
 ```
 
+Check that the demo's own example questions still clear the gate — they are
+hand-written and live in an HTML file, so nothing else would catch it if a retrieval
+or threshold change pushed one below the line:
+
+```bash
+python scripts/27_verify_demo_examples.py --rerank-device cuda
+```
+
 > **On Windows**, set `HF_HUB_DISABLE_SYMLINKS=1` before downloading models.
 > `huggingface_hub` symlinks blobs into snapshot directories by default, which
 > requires Developer Mode or admin rights and otherwise fails with
@@ -58,9 +66,18 @@ python scripts/08_chat.py --smoke -v
 | `POST /query/stream` | the same, as server-sent events |
 
 Liveness and readiness are separate because they answer different questions. The
-service pays a one-off **~23s warm-up** so the first visitor does not: without it the
-cross-encoder loads inside their request and the first query takes **47.8s against
-14.5s steady state**. An orchestrator should hold traffic until `/readyz` is true.
+service pays a one-off warm-up so the first visitor does not: without it the
+cross-encoder loads inside their request and the first query absorbs the whole cost.
+An orchestrator should hold traffic until `/readyz` is true.
+
+Warm-up measured **42.5s, 45.3s and 48.3s** across three cold starts on a GTX 1660 Ti
+(embedder, cross-encoder and a generator ping). `/readyz` reports the actual figure
+for the running process in `warmup_seconds`, so you never have to trust this number:
+
+```bash
+curl localhost:8000/readyz
+# {"ready":true,"models_loaded":["embedder","reranker","llm"],"warmup_seconds":48.3}
+```
 
 Warming with a greeting does not work — the router sends it away from retrieval, so
 the reranker is never touched and the cost simply moves to query one.
@@ -71,7 +88,7 @@ the reranker is never touched and the cost simply moves to query one.
 
 ```bash
 docker compose up --build
-curl localhost:8000/readyz     # false until models load (~23s)
+curl localhost:8000/readyz     # false until models load (~45s)
 open http://localhost:8000
 ```
 
@@ -159,13 +176,18 @@ measured on the same 197 questions:
 | recall@5 | 0.898 | 0.919 |
 | retrieval latency (GPU) | 2.2s median | 4.7s |
 
-End-to-end, streamed, on a GTX 1660 Ti:
+End-to-end, streamed, measured against the running service on a GTX 1660 Ti with
+Ollama co-resident on the same card (the four example questions, `qwen2.5:3b`):
 
-| the user sees | median |
-|---|---|
-| the 5 cited articles | **5.0s** |
-| first words of the answer | **10.8s** |
-| complete answer | **16.1s** |
+| the user sees | median | range |
+|---|---|---|
+| the 5 cited articles | **6.6s** | 6.0–8.0s |
+| first words of the answer | **13.1s** | 12.0–16.9s |
+| complete answer | **28.2s** | 19.8–32.8s |
+
+Reproduce with `scripts/27_verify_demo_examples.py` for the retrieval half, or by
+timing the SSE events from `/query/stream` directly. The completion time varies
+most because it depends on how long an answer the generator decides to write.
 
 **Dev model ≠ demo model.** Evaluation uses Qwen2.5-7B. The demo uses `qwen2.5:3b` so
 answers arrive at a latency a visitor will wait through. Retrieval is identical — same

@@ -77,9 +77,9 @@ The cheapest available wins: the answer *is* reachable with machinery already bu
 | `dq_005` | lookup | 2 | `ablation_article_hybrid_norerank`, `ablation_hybrid_only`, `baseline`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors`, `improved_score_only` |
 | `dq_008` | lookup | 2 | `ablation_bm25_only`, `improved_gate` |
 | `dq_013` | lookup | 10 | `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
-| `dq_015` | lookup | 2 | `ablation_article_hybrid_norerank`, `ablation_bm25_only`, `ablation_hybrid_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_namaa`, `improved_priors`, `improved_score_only` |
+| `dq_015` | lookup | 2 | `ablation_article_hybrid_norerank`, `ablation_bm25_only`, `ablation_hybrid_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors`, `improved_score_only` |
 | `dq_017` | lookup | 2 | `ablation_hybrid_only` |
-| `dq_034` | lookup | 3 | `ablation_hybrid_only`, `improved_namaa` |
+| `dq_034` | lookup | 3 | `ablation_hybrid_only` |
 | `dq_051` | natural | 3 | `ablation_hybrid_only`, `baseline` |
 | `dq_054` | natural | 3 | `ablation_hybrid_only` |
 | `dq_057` | natural | 4 | `improved_contextual` |
@@ -90,22 +90,21 @@ The cheapest available wins: the answer *is* reachable with machinery already bu
 | `dq_085` | natural | 2 | `ablation_article_hybrid_norerank`, `ablation_bm25_only`, `ablation_hybrid_only`, `demo`, `improved_contextual`, `improved_hyde`, `improved_multiquery`, `improved_priors`, `improved_score_only` |
 | `dq_086` | natural | 2 | `improved_contextual` |
 | `dq_092` | natural | 3 | `ablation_hybrid_only`, `baseline` |
-| `dq_102` | natural | 3 | `ablation_article_hybrid_norerank`, `ablation_hybrid_only`, `baseline`, `demo`, `improved_multiquery`, `improved_namaa`, `improved_priors`, `improved_score_only` |
+| `dq_102` | natural | 3 | `ablation_article_hybrid_norerank`, `ablation_hybrid_only`, `baseline`, `demo`, `improved_multiquery`, `improved_priors`, `improved_score_only` |
 | `dq_104` | natural | 2 | `ablation_article_chunk_only`, `ablation_hybrid_only`, `baseline` |
 | `dq_106` | natural | miss | `ablation_hybrid_only` |
 | `dq_110` | natural | 2 | `ablation_bm25_only`, `ablation_hybrid_only`, `baseline` |
 | `dq_111` | natural | 5 | `ablation_hybrid_only` |
-| `dq_112` | natural | 2 | `improved_namaa` |
-| `dq_114` | natural | 2 | `demo`, `improved_hyde`, `improved_multiquery`, `improved_namaa`, `improved_priors` |
+| `dq_114` | natural | 2 | `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
 | `dq_115` | natural | 3 | `demo` |
 | `dq_130` | natural | 2 | `baseline` |
 | `dq_131` | natural | 2 | `ablation_bm25_only`, `improved_contextual` |
 | `dq_139` | natural | 3 | `baseline` |
-| `dq_166` | natural | 2 | `ablation_hybrid_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_namaa`, `improved_priors` |
+| `dq_166` | natural | 2 | `ablation_hybrid_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
 | `dq_167` | natural | miss | `baseline` |
 | `dq_170` | natural | 2 | `ablation_article_chunk_only`, `ablation_article_hybrid_norerank`, `ablation_hybrid_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors`, `improved_score_only` |
 | `q_002` | lookup | 2 | `improved_gate`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
-| `q_007` | lookup | 2 | `ablation_bm25_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_namaa`, `improved_priors` |
+| `q_007` | lookup | 2 | `ablation_bm25_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
 | `q_008` | lookup | 2 | `ablation_bm25_only`, `demo`, `improved_hyde`, `improved_multiquery`, `improved_priors` |
 | `q_014` | natural | 5 | `baseline` |
 | `q_016` | natural | 9 | `improved_contextual` |

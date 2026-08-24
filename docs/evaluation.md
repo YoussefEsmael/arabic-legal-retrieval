@@ -69,9 +69,25 @@ fingerprints differ — or runs predating the field, rather than grandfathering 
 Without this, a paired test across the two would have silently blended two
 definitions of correct.
 
-This guard is not decorative. `improved_namaa.json` predates the fingerprint field
-and is therefore *unpairable*: it shares qids with the current set and nothing else
-would have caught it.
+This guard is not decorative, and it caught something real. `improved_namaa.json` —
+a full pipeline run under the rejected Arabic reranker — predated the fingerprint
+field and was therefore *unpairable*: it shared qids with the current set, so
+nothing else would have flagged it.
+
+It also exposed a gap in the guard itself. `10_significance.py` applied the check;
+`09_failure_analysis.py` did not, and its "another configuration ranks this first"
+tables were quietly comparing the shipped run against that unverifiable one. Adding
+the same check to `09` changed the count of rank-1 losses. **A guard is only worth
+the number of places that apply it**, which is an argument for putting it in one
+shared helper rather than trusting two scripts to agree.
+
+The run itself is retired rather than kept: the Namaa-vs-v2-m3 comparison it was
+supposed to support is measured far better in
+[`reports/reranker_comparison_curated.md`](../reports/reranker_comparison_curated.md),
+where both models re-score an **identical cached candidate pool** so the
+cross-encoder is the only variable. A whole separate pipeline run on unrecorded
+ground truth is weaker evidence for the same claim, and a trap for anything that
+loads `results/*.json`.
 
 ---
 
