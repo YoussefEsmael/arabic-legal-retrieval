@@ -1,0 +1,9 @@
+{
+  "n_questions": 197,
+  "n_refused": 0,
+  "n_judged": 196,
+  "mean_faithfulness": 0.845,
+  "median_faithfulness": 1.0,
+  "fully_faithful_share": 0.5612,
+  "mean_latency_s": 42.62
+}

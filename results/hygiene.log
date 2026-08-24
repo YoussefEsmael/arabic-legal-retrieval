@@ -1,0 +1,30 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+loaded 42,584 chunks from chunks_article_640_120.jsonl
+
+  foreign-jurisdiction chunks removed: 80
+       34  قانون العمل السعودي
+       18  حقوق العاملين في النظام السعودي
+       10  أخلاقيات العمل في الإسلام مع بيان التطبيق في أنظمة المملكة العربية 
+        4  نص اتفاقية المعابر بين إسرائيل والسلطة الفلسطينية 2005
+        4  اتفاقية حول الحركة والعبور فلسطين
+        4  فرض الحراسة على الرعايا اللبنانيين
+        4  اعلان الوفاق بين مصر و السودان
+        1  اجور المعارين الى ليبيا
+        1  عقد القطر
+  chunks cleaned of navigation debris:  93
+  chunks that were pure debris (dropped): 2
+  characters removed: 5,497
+
+  42,584 -> 42,502 chunks
+
+  backed up originals -> C:\Users\yossef\Desktop\trial3\backup_pre_hygiene
+  reusing 42,409 existing embeddings
+  re-embedding 93 changed chunks ...
+
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 391/391 [00:00<00:00, 10861.75it/s]
+  rebuilding FAISS ...
+  rebuilding BM25 ...
+
+  index rebuilt: 42,502 chunks, vocab 52,530
+  -> C:\Users\yossef\Desktop\trial3\results\hygiene_report.json

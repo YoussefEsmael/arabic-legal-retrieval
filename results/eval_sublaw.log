@@ -1,0 +1,21 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Eval set: 45 questions (33 retrievable)
+
+[baseline] chunk=fixed mode=dense rerank=False
+
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 391/391 [00:00<00:00, 8134.75it/s]
+    recall@1=0.364  recall@5=0.576  recall@10=0.818
+    MRR@10=0.472  coverage=0.583  median_query=0.214s
+    -> C:\Users\yossef\Desktop\trial3\results\baseline.json
+
+[improved] chunk=article mode=hybrid rerank=True
+
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]
+Loading weights:  72%|███████▏  | 284/393 [00:00<00:00, 2817.31it/s]
+Loading weights: 100%|██████████| 393/393 [00:00<00:00, 3563.72it/s]
+    recall@1=0.697  recall@5=0.939  recall@10=0.939
+    MRR@10=0.799  coverage=0.811  median_query=4.493s
+    -> C:\Users\yossef\Desktop\trial3\results\improved.json
+
+comparison -> C:\Users\yossef\Desktop\trial3\reports\eval_results.md

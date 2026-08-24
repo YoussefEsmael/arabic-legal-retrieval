@@ -1,0 +1,87 @@
+# Arabic Legal RAG — service + generator.
+#
+#   docker compose up --build
+#   curl localhost:8000/readyz        # false until models load (~23s)
+#   open  http://localhost:8000
+#
+# Two containers because they have different lifecycles: Ollama holds the
+# generation model and is slow to warm, while the API is rebuilt every time the
+# source changes. Keeping them separate means a code change does not evict a
+# 4.7GB model from memory.
+#
+# ## GPU
+#
+# Both services request the GPU. Measured on a 6GB card, they coexist without
+# contention — generation throughput is unchanged by the cross-encoder's
+# residency (27.9 vs 25.9 tok/s, distinct prompts), which was worth checking
+# because the opposite is widely assumed and I assumed it too until I measured.
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama-models:/root/.ollama
+    healthcheck:
+      # `ollama list` succeeds only once the server is actually serving, which
+      # a TCP port check would not tell us.
+      test: ["CMD-SHELL", "ollama list >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  # Pulls the generation model once, then exits. Without this the first query
+  # silently triggers a multi-GB download inside the request.
+  model-init:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c"]
+    command: >
+      "ollama pull ${ALR_DEMO_MODEL:-qwen2.5:3b-instruct-q4_K_M}"
+    restart: "no"
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      ALR_DEMO_MODEL: ${ALR_DEMO_MODEL:-qwen2.5:3b-instruct-q4_K_M}
+      HF_HOME: /cache/huggingface
+    volumes:
+      # Indexes are built, not shipped: ~900MB, and reproducible from
+      # scripts/01-03. Read-only so a running service cannot corrupt them.
+      - ./indexes:/app/indexes:ro
+      - ./data/processed:/app/data/processed:ro
+      - ./results:/app/results:ro
+      # Cross-encoder and embedder weights (~2.5GB), cached across rebuilds.
+      - hf-cache:/cache/huggingface
+    depends_on:
+      ollama:
+        condition: service_healthy
+      model-init:
+        condition: service_completed_successfully
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+volumes:
+  ollama-models:
+  hf-cache:

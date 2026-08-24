@@ -1,0 +1,12 @@
+{
+  "n_cases": 24,
+  "threshold": 0.99,
+  "detection_recall": 0.75,
+  "false_flag_rate": 0.1667,
+  "per_corruption_detection": {
+    "actor_swap": 1.0,
+    "fabrication": 0.5,
+    "negation": 1.0,
+    "number_swap": 0.5
+  }
+}

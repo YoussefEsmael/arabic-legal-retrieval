@@ -1,0 +1,1935 @@
+{
+  "config": "improved_priors",
+  "calibrated_for": "BAAI/bge-m3|BAAI/bge-reranker-v2-m3",
+  "embed_model": "BAAI/bge-m3",
+  "rerank_model": "BAAI/bge-reranker-v2-m3",
+  "scorer": "reranker",
+  "min_sensitivity_floor": 0.85,
+  "best_threshold": -0.4174,
+  "best_point": {
+    "threshold": -0.4174,
+    "specificity": 1.0,
+    "sensitivity": 0.9543,
+    "youden_j": 0.9543
+  },
+  "n_answerable": 197,
+  "n_unanswerable": 42,
+  "sweep": [
+    {
+      "threshold": -8.3924,
+      "specificity": 0.0,
+      "sensitivity": 1.0,
+      "youden_j": 0.0
+    },
+    {
+      "threshold": -8.1768,
+      "specificity": 0.0238,
+      "sensitivity": 1.0,
+      "youden_j": 0.0238
+    },
+    {
+      "threshold": -7.9613,
+      "specificity": 0.0238,
+      "sensitivity": 1.0,
+      "youden_j": 0.0238
+    },
+    {
+      "threshold": -7.7458,
+      "specificity": 0.0238,
+      "sensitivity": 1.0,
+      "youden_j": 0.0238
+    },
+    {
+      "threshold": -7.5302,
+      "specificity": 0.0476,
+      "sensitivity": 1.0,
+      "youden_j": 0.0476
+    },
+    {
+      "threshold": -7.3147,
+      "specificity": 0.0476,
+      "sensitivity": 1.0,
+      "youden_j": 0.0476
+    },
+    {
+      "threshold": -7.0991,
+      "specificity": 0.0714,
+      "sensitivity": 1.0,
+      "youden_j": 0.0714
+    },
+    {
+      "threshold": -6.8836,
+      "specificity": 0.119,
+      "sensitivity": 1.0,
+      "youden_j": 0.119
+    },
+    {
+      "threshold": -6.6681,
+      "specificity": 0.119,
+      "sensitivity": 1.0,
+      "youden_j": 0.119
+    },
+    {
+      "threshold": -6.4525,
+      "specificity": 0.119,
+      "sensitivity": 1.0,
+      "youden_j": 0.119
+    },
+    {
+      "threshold": -6.237,
+      "specificity": 0.119,
+      "sensitivity": 1.0,
+      "youden_j": 0.119
+    },
+    {
+      "threshold": -6.0214,
+      "specificity": 0.1667,
+      "sensitivity": 1.0,
+      "youden_j": 0.1667
+    },
+    {
+      "threshold": -5.8059,
+      "specificity": 0.1667,
+      "sensitivity": 1.0,
+      "youden_j": 0.1667
+    },
+    {
+      "threshold": -5.5904,
+      "specificity": 0.2143,
+      "sensitivity": 1.0,
+      "youden_j": 0.2143
+    },
+    {
+      "threshold": -5.3748,
+      "specificity": 0.2143,
+      "sensitivity": 1.0,
+      "youden_j": 0.2143
+    },
+    {
+      "threshold": -5.1593,
+      "specificity": 0.2857,
+      "sensitivity": 1.0,
+      "youden_j": 0.2857
+    },
+    {
+      "threshold": -4.9437,
+      "specificity": 0.3571,
+      "sensitivity": 1.0,
+      "youden_j": 0.3571
+    },
+    {
+      "threshold": -4.7282,
+      "specificity": 0.4048,
+      "sensitivity": 1.0,
+      "youden_j": 0.4048
+    },
+    {
+      "threshold": -4.5127,
+      "specificity": 0.4524,
+      "sensitivity": 1.0,
+      "youden_j": 0.4524
+    },
+    {
+      "threshold": -4.2971,
+      "specificity": 0.4524,
+      "sensitivity": 1.0,
+      "youden_j": 0.4524
+    },
+    {
+      "threshold": -4.0816,
+      "specificity": 0.5476,
+      "sensitivity": 1.0,
+      "youden_j": 0.5476
+    },
+    {
+      "threshold": -3.866,
+      "specificity": 0.619,
+      "sensitivity": 1.0,
+      "youden_j": 0.619
+    },
+    {
+      "threshold": -3.6505,
+      "specificity": 0.619,
+      "sensitivity": 1.0,
+      "youden_j": 0.619
+    },
+    {
+      "threshold": -3.435,
+      "specificity": 0.6667,
+      "sensitivity": 1.0,
+      "youden_j": 0.6667
+    },
+    {
+      "threshold": -3.2194,
+      "specificity": 0.6905,
+      "sensitivity": 1.0,
+      "youden_j": 0.6905
+    },
+    {
+      "threshold": -3.0039,
+      "specificity": 0.7619,
+      "sensitivity": 1.0,
+      "youden_j": 0.7619
+    },
+    {
+      "threshold": -2.7883,
+      "specificity": 0.7857,
+      "sensitivity": 1.0,
+      "youden_j": 0.7857
+    },
+    {
+      "threshold": -2.5728,
+      "specificity": 0.7857,
+      "sensitivity": 1.0,
+      "youden_j": 0.7857
+    },
+    {
+      "threshold": -2.3573,
+      "specificity": 0.8095,
+      "sensitivity": 1.0,
+      "youden_j": 0.8095
+    },
+    {
+      "threshold": -2.1417,
+      "specificity": 0.8095,
+      "sensitivity": 1.0,
+      "youden_j": 0.8095
+    },
+    {
+      "threshold": -1.9262,
+      "specificity": 0.8095,
+      "sensitivity": 0.9949,
+      "youden_j": 0.8044
+    },
+    {
+      "threshold": -1.7106,
+      "specificity": 0.8333,
+      "sensitivity": 0.9949,
+      "youden_j": 0.8283
+    },
+    {
+      "threshold": -1.4951,
+      "specificity": 0.8333,
+      "sensitivity": 0.9949,
+      "youden_j": 0.8283
+    },
+    {
+      "threshold": -1.2796,
+      "specificity": 0.881,
+      "sensitivity": 0.9898,
+      "youden_j": 0.8708
+    },
+    {
+      "threshold": -1.064,
+      "specificity": 0.9286,
+      "sensitivity": 0.9848,
+      "youden_j": 0.9133
+    },
+    {
+      "threshold": -0.8485,
+      "specificity": 0.9286,
+      "sensitivity": 0.9746,
+      "youden_j": 0.9032
+    },
+    {
+      "threshold": -0.6329,
+      "specificity": 0.9762,
+      "sensitivity": 0.9645,
+      "youden_j": 0.9407
+    },
+    {
+      "threshold": -0.4174,
+      "specificity": 1.0,
+      "sensitivity": 0.9543,
+      "youden_j": 0.9543
+    },
+    {
+      "threshold": -0.2019,
+      "specificity": 1.0,
+      "sensitivity": 0.9442,
+      "youden_j": 0.9442
+    },
+    {
+      "threshold": 0.0137,
+      "specificity": 1.0,
+      "sensitivity": 0.9289,
+      "youden_j": 0.9289
+    },
+    {
+      "threshold": 0.2292,
+      "specificity": 1.0,
+      "sensitivity": 0.9137,
+      "youden_j": 0.9137
+    },
+    {
+      "threshold": 0.4448,
+      "specificity": 1.0,
+      "sensitivity": 0.9036,
+      "youden_j": 0.9036
+    },
+    {
+      "threshold": 0.6603,
+      "specificity": 1.0,
+      "sensitivity": 0.8883,
+      "youden_j": 0.8883
+    },
+    {
+      "threshold": 0.8758,
+      "specificity": 1.0,
+      "sensitivity": 0.8832,
+      "youden_j": 0.8832
+    },
+    {
+      "threshold": 1.0914,
+      "specificity": 1.0,
+      "sensitivity": 0.8579,
+      "youden_j": 0.8579
+    },
+    {
+      "threshold": 1.3069,
+      "specificity": 1.0,
+      "sensitivity": 0.8173,
+      "youden_j": 0.8173
+    },
+    {
+      "threshold": 1.5225,
+      "specificity": 1.0,
+      "sensitivity": 0.7817,
+      "youden_j": 0.7817
+    },
+    {
+      "threshold": 1.738,
+      "specificity": 1.0,
+      "sensitivity": 0.7716,
+      "youden_j": 0.7716
+    },
+    {
+      "threshold": 1.9535,
+      "specificity": 1.0,
+      "sensitivity": 0.7462,
+      "youden_j": 0.7462
+    },
+    {
+      "threshold": 2.1691,
+      "specificity": 1.0,
+      "sensitivity": 0.6954,
+      "youden_j": 0.6954
+    },
+    {
+      "threshold": 2.3846,
+      "specificity": 1.0,
+      "sensitivity": 0.6497,
+      "youden_j": 0.6497
+    },
+    {
+      "threshold": 2.6002,
+      "specificity": 1.0,
+      "sensitivity": 0.6142,
+      "youden_j": 0.6142
+    },
+    {
+      "threshold": 2.8157,
+      "specificity": 1.0,
+      "sensitivity": 0.5838,
+      "youden_j": 0.5838
+    },
+    {
+      "threshold": 3.0312,
+      "specificity": 1.0,
+      "sensitivity": 0.5533,
+      "youden_j": 0.5533
+    },
+    {
+      "threshold": 3.2468,
+      "specificity": 1.0,
+      "sensitivity": 0.5228,
+      "youden_j": 0.5228
+    },
+    {
+      "threshold": 3.4623,
+      "specificity": 1.0,
+      "sensitivity": 0.4772,
+      "youden_j": 0.4772
+    },
+    {
+      "threshold": 3.6779,
+      "specificity": 1.0,
+      "sensitivity": 0.4467,
+      "youden_j": 0.4467
+    },
+    {
+      "threshold": 3.8934,
+      "specificity": 1.0,
+      "sensitivity": 0.4061,
+      "youden_j": 0.4061
+    },
+    {
+      "threshold": 4.1089,
+      "specificity": 1.0,
+      "sensitivity": 0.3553,
+      "youden_j": 0.3553
+    },
+    {
+      "threshold": 4.3245,
+      "specificity": 1.0,
+      "sensitivity": 0.3249,
+      "youden_j": 0.3249
+    },
+    {
+      "threshold": 4.54,
+      "specificity": 1.0,
+      "sensitivity": 0.2944,
+      "youden_j": 0.2944
+    },
+    {
+      "threshold": 4.7556,
+      "specificity": 1.0,
+      "sensitivity": 0.264,
+      "youden_j": 0.264
+    },
+    {
+      "threshold": 4.9711,
+      "specificity": 1.0,
+      "sensitivity": 0.2183,
+      "youden_j": 0.2183
+    },
+    {
+      "threshold": 5.1866,
+      "specificity": 1.0,
+      "sensitivity": 0.198,
+      "youden_j": 0.198
+    },
+    {
+      "threshold": 5.4022,
+      "specificity": 1.0,
+      "sensitivity": 0.1726,
+      "youden_j": 0.1726
+    },
+    {
+      "threshold": 5.6177,
+      "specificity": 1.0,
+      "sensitivity": 0.1574,
+      "youden_j": 0.1574
+    },
+    {
+      "threshold": 5.8333,
+      "specificity": 1.0,
+      "sensitivity": 0.1472,
+      "youden_j": 0.1472
+    },
+    {
+      "threshold": 6.0488,
+      "specificity": 1.0,
+      "sensitivity": 0.132,
+      "youden_j": 0.132
+    },
+    {
+      "threshold": 6.2643,
+      "specificity": 1.0,
+      "sensitivity": 0.1066,
+      "youden_j": 0.1066
+    },
+    {
+      "threshold": 6.4799,
+      "specificity": 1.0,
+      "sensitivity": 0.0914,
+      "youden_j": 0.0914
+    },
+    {
+      "threshold": 6.6954,
+      "specificity": 1.0,
+      "sensitivity": 0.0812,
+      "youden_j": 0.0812
+    },
+    {
+      "threshold": 6.911,
+      "specificity": 1.0,
+      "sensitivity": 0.0761,
+      "youden_j": 0.0761
+    },
+    {
+      "threshold": 7.1265,
+      "specificity": 1.0,
+      "sensitivity": 0.0558,
+      "youden_j": 0.0558
+    },
+    {
+      "threshold": 7.3421,
+      "specificity": 1.0,
+      "sensitivity": 0.0406,
+      "youden_j": 0.0406
+    },
+    {
+      "threshold": 7.5576,
+      "specificity": 1.0,
+      "sensitivity": 0.0305,
+      "youden_j": 0.0305
+    },
+    {
+      "threshold": 7.7731,
+      "specificity": 1.0,
+      "sensitivity": 0.0203,
+      "youden_j": 0.0203
+    },
+    {
+      "threshold": 7.9887,
+      "specificity": 1.0,
+      "sensitivity": 0.0152,
+      "youden_j": 0.0152
+    },
+    {
+      "threshold": 8.2042,
+      "specificity": 1.0,
+      "sensitivity": 0.0102,
+      "youden_j": 0.0102
+    },
+    {
+      "threshold": 8.4198,
+      "specificity": 1.0,
+      "sensitivity": 0.0102,
+      "youden_j": 0.0102
+    },
+    {
+      "threshold": 8.6353,
+      "specificity": 1.0,
+      "sensitivity": 0.0051,
+      "youden_j": 0.0051
+    }
+  ],
+  "per_question": [
+    {
+      "qid": "q_001",
+      "question_type": "retrievable",
+      "top_score": 4.315527439117432,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الاول › الباب الاول › الفصل الاول — مادة 3"
+    },
+    {
+      "qid": "q_002",
+      "question_type": "retrievable",
+      "top_score": 0.2450842410326004,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثاني › الفصل الثاني — مادة 30–مادة 31"
+    },
+    {
+      "qid": "q_003",
+      "question_type": "retrievable",
+      "top_score": 3.368971347808838,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الثاني › الباب الثالث › الفصل الثاني — مادة 71–مادة 72"
+    },
+    {
+      "qid": "q_004",
+      "question_type": "retrievable",
+      "top_score": 4.133861541748047,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الثاني › الباب الثالث › الفصل السادس — مادة 115–مادة 117"
+    },
+    {
+      "qid": "q_005",
+      "question_type": "retrievable",
+      "top_score": 1.87371027469635,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الثاني › الباب الثالث › الفصل العاشر — مادة 144"
+    },
+    {
+      "qid": "q_006",
+      "question_type": "retrievable",
+      "top_score": 4.294916152954102,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الثاني › الباب الرابع — مادة 204–مادة 205"
+    },
+    {
+      "qid": "q_007",
+      "question_type": "retrievable",
+      "top_score": 5.240860939025879,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثاني › الفصل الاول — مادة 232"
+    },
+    {
+      "qid": "q_008",
+      "question_type": "retrievable",
+      "top_score": 2.871811866760254,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثاني › الفصل الرابع — مادة 247"
+    },
+    {
+      "qid": "q_009",
+      "question_type": "retrievable",
+      "top_score": 3.060798406600952,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثاني › الفصل الخامس — مادة 260"
+    },
+    {
+      "qid": "q_010",
+      "question_type": "retrievable",
+      "top_score": 4.876528739929199,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الفصل السابع — مادة 282–مادة 284"
+    },
+    {
+      "qid": "q_011",
+      "question_type": "retrievable",
+      "top_score": -1.9836490154266357,
+      "top_citation": "الإجراءات أمام المحكمة — الطعن رقم 1023 لسنة 21"
+    },
+    {
+      "qid": "q_012",
+      "question_type": "retrievable",
+      "top_score": 2.605872631072998,
+      "top_citation": "قانون الإجراءات الجنائية — الكتاب الثاني › الباب الثالث › الفصل الاول — مادة 366"
+    },
+    {
+      "qid": "q_013",
+      "question_type": "retrievable",
+      "top_score": 4.063754081726074,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثالث › الباب الثاني — مادة 403–مادة 404"
+    },
+    {
+      "qid": "q_014",
+      "question_type": "retrievable",
+      "top_score": 1.4870824813842773,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثالث — مادة 442"
+    },
+    {
+      "qid": "q_015",
+      "question_type": "retrievable",
+      "top_score": 3.1891775131225586,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الرابع › الباب الثالث — مادة 483–مادة 485"
+    },
+    {
+      "qid": "q_016",
+      "question_type": "retrievable",
+      "top_score": -0.1884680837392807,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب العاشر › الفصل الاول — مادة 219–مادة 221"
+    },
+    {
+      "qid": "q_017",
+      "question_type": "retrievable",
+      "top_score": 6.109161376953125,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثالث › الفصل الرابع — مادة 95 مكررا"
+    },
+    {
+      "qid": "q_018",
+      "question_type": "retrievable",
+      "top_score": 4.571567535400391,
+      "top_citation": "قانون العقــــوبات — قانون رقم 58 لسنة 1937 (ج2) — الكتاب الرابع › الباب الاول — مادة 5"
+    },
+    {
+      "qid": "q_019",
+      "question_type": "retrievable",
+      "top_score": 6.635637283325195,
+      "top_citation": "قانون العقــــوبات — قانون رقم 58 لسنة 1937 (ج2) — الكتاب الثاني › الباب الثامن — مادة 55"
+    },
+    {
+      "qid": "q_020",
+      "question_type": "retrievable",
+      "top_score": 7.426903247833252,
+      "top_citation": "نموذج كــود قانون العقوبات — جزء 15/93"
+    },
+    {
+      "qid": "q_021",
+      "question_type": "retrievable",
+      "top_score": 6.3588080406188965,
+      "top_citation": "قانون العقــــوبات — قسم 11 — الكتاب الثاني › الباب الثاني — مادة 86 مكررا–مادة 86 مكررا"
+    },
+    {
+      "qid": "q_022",
+      "question_type": "retrievable",
+      "top_score": -0.438159316778183,
+      "top_citation": "قانون العقــــوبات — قسم 11 — الكتاب الثاني › الباب الثاني — مادة 90 مكررا–مادة 91"
+    },
+    {
+      "qid": "q_023",
+      "question_type": "retrievable",
+      "top_score": 5.040287494659424,
+      "top_citation": "نموذج كــود قانون العقوبات — جزء 28/93"
+    },
+    {
+      "qid": "q_024",
+      "question_type": "retrievable",
+      "top_score": 6.7052741050720215,
+      "top_citation": "قانون العقــــوبات — قسم 13 — الكتاب الثاني › الباب الثالث — مادة 106 مكررا"
+    },
+    {
+      "qid": "q_025",
+      "question_type": "retrievable",
+      "top_score": 7.81832218170166,
+      "top_citation": "قانون العقــــوبات — قسم 13 — الكتاب الثاني › الباب الرابع — مادة 118 مكررا"
+    },
+    {
+      "qid": "q_026",
+      "question_type": "retrievable",
+      "top_score": 5.92034912109375,
+      "top_citation": "قانون العقــــوبات — قسم 14 — الكتاب الثاني › الباب السابع — مادة 137 مكررا–مادة 137 مكررا"
+    },
+    {
+      "qid": "q_027",
+      "question_type": "retrievable",
+      "top_score": 1.010824203491211,
+      "top_citation": "قانون العقــــوبات — قسم 14 — الكتاب الثاني › الباب العاشر — مادة 162"
+    },
+    {
+      "qid": "q_028",
+      "question_type": "retrievable",
+      "top_score": 4.627422332763672,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني › الباب العاشر — مادة 183–مادة 185"
+    },
+    {
+      "qid": "q_029",
+      "question_type": "retrievable",
+      "top_score": 6.164785861968994,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث — مادة 201"
+    },
+    {
+      "qid": "q_030",
+      "question_type": "retrievable",
+      "top_score": 8.030768394470215,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث — مادة 219"
+    },
+    {
+      "qid": "q_031",
+      "question_type": "retrievable",
+      "top_score": 7.302468299865723,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث › الباب الخامس — مادة 287–مادة 289"
+    },
+    {
+      "qid": "q_032",
+      "question_type": "retrievable",
+      "top_score": 5.604874134063721,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني — مادة 318–مادة 321"
+    },
+    {
+      "qid": "q_033",
+      "question_type": "retrievable",
+      "top_score": 1.3888791799545288,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني › الباب العاشر — مادة 345"
+    },
+    {
+      "qid": "oos_001",
+      "question_type": "out_of_scope",
+      "top_score": -8.392386436462402,
+      "top_citation": "حمـاية العلامـات التجارية عبر الانترنت — الباب الثاني › الفصل الاول — مادة 711 — جزء 37/48"
+    },
+    {
+      "qid": "oos_002",
+      "question_type": "out_of_scope",
+      "top_score": -6.217433929443359,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني — مادة 324 مكررا–مادة 325"
+    },
+    {
+      "qid": "oos_003",
+      "question_type": "out_of_scope",
+      "top_score": -4.256112098693848,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثالث › الباب الاول › الفصل الثاني — مادة 899–مادة 900"
+    },
+    {
+      "qid": "oos_004",
+      "question_type": "out_of_scope",
+      "top_score": -4.0661468505859375,
+      "top_citation": "قانون الهجرة ورعاية المصريين بالخارج — جزء 5/6"
+    },
+    {
+      "qid": "oos_005",
+      "question_type": "out_of_scope",
+      "top_score": -7.137509346008301,
+      "top_citation": "قانون ضريبة الدمغة المصرى — الباب الاول › الفصل الخامس — مادة 102 — جزء 16/20"
+    },
+    {
+      "qid": "oos_006",
+      "question_type": "out_of_scope",
+      "top_score": -6.958233833312988,
+      "top_citation": "جداول قانون المخدرات — الباب السابع › الفصل السابع — مادة 28–مادة 30"
+    },
+    {
+      "qid": "oos_007",
+      "question_type": "out_of_scope",
+      "top_score": -6.2368245124816895,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث — مادة 204 مكررا–مادة 204 مكررا"
+    },
+    {
+      "qid": "oos_008",
+      "question_type": "out_of_scope",
+      "top_score": -3.970050573348999,
+      "top_citation": "دستور واحد وسبعين — الباب الثالث — مادة 57–مادة 59"
+    },
+    {
+      "qid": "dq_001",
+      "question_type": "retrievable",
+      "top_score": 4.824801445007324,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الفصل الاول — مادة 1–مادة 2"
+    },
+    {
+      "qid": "dq_002",
+      "question_type": "retrievable",
+      "top_score": 1.8312079906463623,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الفصل الثالث — مادة 81–مادة 82"
+    },
+    {
+      "qid": "dq_003",
+      "question_type": "retrievable",
+      "top_score": 3.380373954772949,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الاول › الباب الاول › الفصل الاول — مادة 127"
+    },
+    {
+      "qid": "dq_004",
+      "question_type": "retrievable",
+      "top_score": 5.130769729614258,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الاول › الباب الاول › الفصل الثالث — مادة 171"
+    },
+    {
+      "qid": "dq_005",
+      "question_type": "retrievable",
+      "top_score": 1.4679256677627563,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الاول › الباب الثاني › الفصل الثاني — مادة 218–مادة 220"
+    },
+    {
+      "qid": "dq_006",
+      "question_type": "retrievable",
+      "top_score": 4.409891605377197,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الاول › الباب الثاني › الفصل الثالث — مادة 260–مادة 261"
+    },
+    {
+      "qid": "dq_007",
+      "question_type": "retrievable",
+      "top_score": 3.0673556327819824,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الاول › الباب الثالث › الفصل الثالث — مادة 301–مادة 302"
+    },
+    {
+      "qid": "dq_008",
+      "question_type": "retrievable",
+      "top_score": 1.330796718597412,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث — مادة 342–مادة 343"
+    },
+    {
+      "qid": "dq_009",
+      "question_type": "retrievable",
+      "top_score": 3.7378599643707275,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الاول — مادة 381–مادة 382"
+    },
+    {
+      "qid": "dq_010",
+      "question_type": "retrievable",
+      "top_score": 2.398421287536621,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الاول › الفصل الاول — مادة 450–مادة 452"
+    },
+    {
+      "qid": "dq_011",
+      "question_type": "retrievable",
+      "top_score": 1.9618113040924072,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثاني › الباب الاول › الفصل الرابع — مادة 505–مادة 506"
+    },
+    {
+      "qid": "dq_012",
+      "question_type": "retrievable",
+      "top_score": 2.5680742263793945,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثاني › الباب الاول › الفصل الخامس — مادة 547–مادة 548"
+    },
+    {
+      "qid": "dq_013",
+      "question_type": "retrievable",
+      "top_score": 2.8982322216033936,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الثاني › الفصل الاول — مادة 592"
+    },
+    {
+      "qid": "dq_014",
+      "question_type": "retrievable",
+      "top_score": 2.13368821144104,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الثاني › الفصل الثاني — مادة 640–مادة 641"
+    },
+    {
+      "qid": "dq_015",
+      "question_type": "retrievable",
+      "top_score": 4.829807758331299,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الثالث › الفصل الثاني — مادة 683"
+    },
+    {
+      "qid": "dq_016",
+      "question_type": "retrievable",
+      "top_score": 4.072687149047852,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الثالث › الفصل الخامس — مادة 729–مادة 730"
+    },
+    {
+      "qid": "dq_017",
+      "question_type": "retrievable",
+      "top_score": 1.7127876281738281,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثاني › الباب الخامس › الفصل الثاني — مادة 787–مادة 788"
+    },
+    {
+      "qid": "dq_018",
+      "question_type": "retrievable",
+      "top_score": 3.847221851348877,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثالث › الباب الاول › الفصل الاول — مادة 821–مادة 823"
+    },
+    {
+      "qid": "dq_019",
+      "question_type": "retrievable",
+      "top_score": 3.3732166290283203,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثالث › الباب الاول › الفصل الاول — مادة 860–مادة 861"
+    },
+    {
+      "qid": "dq_020",
+      "question_type": "retrievable",
+      "top_score": 1.4632070064544678,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثالث › الباب الاول › الفصل الثاني — مادة 901–مادة 903"
+    },
+    {
+      "qid": "dq_021",
+      "question_type": "retrievable",
+      "top_score": 3.712148427963257,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثالث › الباب الاول › الفصل الثاني — مادة 947–مادة 948"
+    },
+    {
+      "qid": "dq_022",
+      "question_type": "retrievable",
+      "top_score": 4.755532741546631,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الثالث › الباب الثاني › الفصل الاول — مادة 990–مادة 991"
+    },
+    {
+      "qid": "dq_023",
+      "question_type": "retrievable",
+      "top_score": 1.787929654121399,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الرابع › الباب الاول › الفصل الاول — مادة 1034–مادة 1035"
+    },
+    {
+      "qid": "dq_024",
+      "question_type": "retrievable",
+      "top_score": 3.515380382537842,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الرابع › الباب الاول › الفصل الثاني — مادة 1072–مادة 1073"
+    },
+    {
+      "qid": "dq_025",
+      "question_type": "retrievable",
+      "top_score": 3.973576068878174,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الرابع › الباب الثالث › الفصل الثالث — مادة 1112–مادة 1113"
+    },
+    {
+      "qid": "dq_026",
+      "question_type": "retrievable",
+      "top_score": 4.191271781921387,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 48–مادة 136"
+    },
+    {
+      "qid": "dq_027",
+      "question_type": "retrievable",
+      "top_score": 6.182623863220215,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 248–مادة 251"
+    },
+    {
+      "qid": "dq_028",
+      "question_type": "retrievable",
+      "top_score": 4.905275821685791,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 248–مادة 251"
+    },
+    {
+      "qid": "dq_029",
+      "question_type": "retrievable",
+      "top_score": 3.402822732925415,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 263"
+    },
+    {
+      "qid": "dq_030",
+      "question_type": "retrievable",
+      "top_score": 5.147075653076172,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 269–مادة 274"
+    },
+    {
+      "qid": "dq_031",
+      "question_type": "retrievable",
+      "top_score": 5.317657947540283,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 269–مادة 274"
+    },
+    {
+      "qid": "dq_032",
+      "question_type": "retrievable",
+      "top_score": 4.805803298950195,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 275–مادة 278"
+    },
+    {
+      "qid": "dq_033",
+      "question_type": "retrievable",
+      "top_score": 6.652460098266602,
+      "top_citation": "تعديل قانون المرافعات بالقانون رقم 76 لسنة 2007 — الباب الاول — مادة 279"
+    },
+    {
+      "qid": "dq_034",
+      "question_type": "retrievable",
+      "top_score": 7.043179512023926,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الرابع › الباب الاول — مادة 1"
+    },
+    {
+      "qid": "dq_035",
+      "question_type": "retrievable",
+      "top_score": -0.6956707239151001,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب الثاني — مادة 71"
+    },
+    {
+      "qid": "dq_036",
+      "question_type": "retrievable",
+      "top_score": 6.982682228088379,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب السادس › الفصل الثالث — مادة 126–مادة 126 مكرر"
+    },
+    {
+      "qid": "dq_037",
+      "question_type": "retrievable",
+      "top_score": 6.967626571655273,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب التاسع › الفصل الثالث — مادة 192–مادة 193"
+    },
+    {
+      "qid": "dq_038",
+      "question_type": "retrievable",
+      "top_score": 3.9853038787841797,
+      "top_citation": "قانون المرافعات — الفصل الرابع — مادة 257–مادة 258"
+    },
+    {
+      "qid": "dq_039",
+      "question_type": "retrievable",
+      "top_score": 1.679863452911377,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الاول › الفصل الاول — مادة 316–مادة 317"
+    },
+    {
+      "qid": "dq_041",
+      "question_type": "retrievable",
+      "top_score": 3.224560260772705,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الثالث › الفرع الرابع — مادة 446–مادة 447"
+    },
+    {
+      "qid": "dq_043",
+      "question_type": "retrievable",
+      "top_score": -0.2376517355442047,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب الاول › الفصل الرابع — مادة 56–مادة 58"
+    },
+    {
+      "qid": "dq_044",
+      "question_type": "retrievable",
+      "top_score": 3.9588820934295654,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب السادس › الفصل الثاني — مادة 120–مادة 122"
+    },
+    {
+      "qid": "dq_045",
+      "question_type": "retrievable",
+      "top_score": 5.452065467834473,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب التاسع › الفصل الاول — مادة 185–مادة 186"
+    },
+    {
+      "qid": "dq_046",
+      "question_type": "retrievable",
+      "top_score": 7.394643783569336,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب العاشر › الفصل الرابع — مادة 251"
+    },
+    {
+      "qid": "dq_047",
+      "question_type": "retrievable",
+      "top_score": 3.598536491394043,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الاول — مادة 396–مادة 397"
+    },
+    {
+      "qid": "dq_048",
+      "question_type": "retrievable",
+      "top_score": 2.1680710315704346,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الاول — مادة 385–مادة 386"
+    },
+    {
+      "qid": "dq_049",
+      "question_type": "retrievable",
+      "top_score": 5.313382148742676,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الثالث › الفرع الرابع — مادة 446–مادة 447"
+    },
+    {
+      "qid": "dq_050",
+      "question_type": "retrievable",
+      "top_score": 6.983804702758789,
+      "top_citation": "الاسماء التجاريه — قانون رقم 55 لسنة 1951 (ج1) — مادة 1–مادة 2"
+    },
+    {
+      "qid": "dq_051",
+      "question_type": "retrievable",
+      "top_score": 0.5898131132125854,
+      "top_citation": "الاسماء التجاريه — قانون رقم 55 لسنة 1951 (ج2) — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_052",
+      "question_type": "retrievable",
+      "top_score": 4.84954833984375,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 4–مادة 5"
+    },
+    {
+      "qid": "dq_053",
+      "question_type": "retrievable",
+      "top_score": 4.232362270355225,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 4–مادة 5"
+    },
+    {
+      "qid": "dq_054",
+      "question_type": "retrievable",
+      "top_score": 0.07527828216552734,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 3"
+    },
+    {
+      "qid": "dq_055",
+      "question_type": "retrievable",
+      "top_score": -1.0344536304473877,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_056",
+      "question_type": "retrievable",
+      "top_score": 7.196403503417969,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 1–مادة 2"
+    },
+    {
+      "qid": "dq_057",
+      "question_type": "retrievable",
+      "top_score": 0.9743086099624634,
+      "top_citation": "الاسماء التجاريه — قانون رقم 55 لسنة 1951 (ج2) — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_058",
+      "question_type": "retrievable",
+      "top_score": 2.019312620162964,
+      "top_citation": "قانون الاسماء التجارية — قانون رقم 55 لسنة 1951 (ج2) — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_059",
+      "question_type": "retrievable",
+      "top_score": 8.556150436401367,
+      "top_citation": "الاسماء التجاريه — قانون رقم 55 لسنة 1951 (ج1) — مادة 6"
+    },
+    {
+      "qid": "dq_060",
+      "question_type": "retrievable",
+      "top_score": -1.2082693576812744,
+      "top_citation": "المحل التجارى — الطعن رقم 629 لسنة 43"
+    },
+    {
+      "qid": "dq_061",
+      "question_type": "retrievable",
+      "top_score": 0.12994453310966492,
+      "top_citation": "قانون الاسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_062",
+      "question_type": "retrievable",
+      "top_score": 2.7507472038269043,
+      "top_citation": "العلامات والبيانات التجارية — قانون رقم 57 لسنة 1939 — الباب الاول — مادة 1"
+    },
+    {
+      "qid": "dq_063",
+      "question_type": "retrievable",
+      "top_score": 4.041705131530762,
+      "top_citation": "العلامات والبيانات التجارية — قانون رقم 57 لسنة 1939 — الباب الثاني — مادة 10–مادة 11"
+    },
+    {
+      "qid": "dq_064",
+      "question_type": "retrievable",
+      "top_score": 2.4164717197418213,
+      "top_citation": "العلامات والبيانات التجارية — قانون رقم 57 لسنة 1939 — الباب الثالث — مادة 18–مادة 19"
+    },
+    {
+      "qid": "dq_065",
+      "question_type": "retrievable",
+      "top_score": 1.8651728630065918,
+      "top_citation": "العلامات والبيانات التجارية — قانون رقم 57 لسنة 1939 — الباب الخامس — مادة 27–مادة 28"
+    },
+    {
+      "qid": "dq_066",
+      "question_type": "retrievable",
+      "top_score": 6.172047138214111,
+      "top_citation": "قانون حماية الملكية الفكرية — جزء 33/59"
+    },
+    {
+      "qid": "dq_067",
+      "question_type": "retrievable",
+      "top_score": 3.2504491806030273,
+      "top_citation": "العلامات والبيانات التجارية — قسم 2 — الباب السابع — مادة 38–مادة 39"
+    },
+    {
+      "qid": "dq_068",
+      "question_type": "retrievable",
+      "top_score": 7.196403503417969,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 1–مادة 2"
+    },
+    {
+      "qid": "dq_069",
+      "question_type": "retrievable",
+      "top_score": 0.9743086099624634,
+      "top_citation": "الاسماء التجاريه — قانون رقم 55 لسنة 1951 (ج2) — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_070",
+      "question_type": "retrievable",
+      "top_score": -0.17485184967517853,
+      "top_citation": "قانون الاسماء التجارية — قانون رقم 55 لسنة 1951 (ج2) — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_071",
+      "question_type": "retrievable",
+      "top_score": 7.688773155212402,
+      "top_citation": "قانون الاسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 6"
+    },
+    {
+      "qid": "dq_072",
+      "question_type": "retrievable",
+      "top_score": 0.07527828216552734,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 3"
+    },
+    {
+      "qid": "dq_073",
+      "question_type": "retrievable",
+      "top_score": 3.5145840644836426,
+      "top_citation": "الأسماء التجارية — قانون رقم 55 لسنة 1951 (ج1) — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_074",
+      "question_type": "retrievable",
+      "top_score": -0.1121767908334732,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الاول — مادة 5–مادة 6"
+    },
+    {
+      "qid": "dq_075",
+      "question_type": "retrievable",
+      "top_score": 4.787275314331055,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الاول — مادة 10–مادة 11"
+    },
+    {
+      "qid": "dq_076",
+      "question_type": "retrievable",
+      "top_score": 2.206331253051758,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الثاني — مادة 18–مادة 19"
+    },
+    {
+      "qid": "dq_077",
+      "question_type": "retrievable",
+      "top_score": 3.975102424621582,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الثالث — مادة 24–مادة 25"
+    },
+    {
+      "qid": "dq_078",
+      "question_type": "retrievable",
+      "top_score": 3.0248260498046875,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الرابع — مادة 28–مادة 29"
+    },
+    {
+      "qid": "dq_079",
+      "question_type": "retrievable",
+      "top_score": 1.125382423400879,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الرابع › الفرع الاول — مادة 36–مادة 37"
+    },
+    {
+      "qid": "dq_080",
+      "question_type": "retrievable",
+      "top_score": 0.9733624458312988,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الرابع › الفرع الاول — مادة 30–مادة 31"
+    },
+    {
+      "qid": "dq_081",
+      "question_type": "retrievable",
+      "top_score": 3.832343816757202,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثاني › الفصل الرابع › الفرع الثاني — مادة 51–مادة 52"
+    },
+    {
+      "qid": "dq_082",
+      "question_type": "retrievable",
+      "top_score": 2.441100597381592,
+      "top_citation": "الإدعاء بالتزوير — الطعن رقم 222 لسنة 36"
+    },
+    {
+      "qid": "dq_083",
+      "question_type": "retrievable",
+      "top_score": 1.1967021226882935,
+      "top_citation": "الاثبات بالكتابة — الطعن رقم 1995 لسنة 50"
+    },
+    {
+      "qid": "dq_084",
+      "question_type": "retrievable",
+      "top_score": 1.0932600498199463,
+      "top_citation": "الاجراءات امام محكمة الجنايات — الطعن رقم 499 لسنة 37"
+    },
+    {
+      "qid": "dq_085",
+      "question_type": "retrievable",
+      "top_score": 5.765925407409668,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثالث — مادة 75–مادة 77"
+    },
+    {
+      "qid": "dq_086",
+      "question_type": "retrievable",
+      "top_score": 1.9548656940460205,
+      "top_citation": "قـــــــــــــــــانون الإجراءات الجنائية — الكتاب الثاني › الباب الثاني › الفصل السادس — مادة 273"
+    },
+    {
+      "qid": "dq_087",
+      "question_type": "retrievable",
+      "top_score": 3.8487138748168945,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثالث — مادة 97–مادة 98"
+    },
+    {
+      "qid": "dq_088",
+      "question_type": "retrievable",
+      "top_score": 2.3459391593933105,
+      "top_citation": "حجية الحكم — الطعن رقم 583 لسنة 47"
+    },
+    {
+      "qid": "dq_089",
+      "question_type": "retrievable",
+      "top_score": 1.3110668659210205,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الخامس › الفصل الثاني — مادة 108–مادة 111"
+    },
+    {
+      "qid": "dq_090",
+      "question_type": "retrievable",
+      "top_score": -0.9533764123916626,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب السادس — مادة 114–مادة 115"
+    },
+    {
+      "qid": "dq_091",
+      "question_type": "retrievable",
+      "top_score": 2.9408998489379883,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب السادس — مادة 125–مادة 127"
+    },
+    {
+      "qid": "dq_092",
+      "question_type": "retrievable",
+      "top_score": -0.2746090292930603,
+      "top_citation": "خبير — الطعن رقم 4 لسنة 24–الطعن رقم 565 لسنة 24"
+    },
+    {
+      "qid": "dq_093",
+      "question_type": "retrievable",
+      "top_score": 2.2200422286987305,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثامن — مادة 139–مادة 140"
+    },
+    {
+      "qid": "dq_094",
+      "question_type": "retrievable",
+      "top_score": 1.7752671241760254,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب الثامن — مادة 156–مادة 157"
+    },
+    {
+      "qid": "dq_095",
+      "question_type": "retrievable",
+      "top_score": 5.114574432373047,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثامن — مادة 150–مادة 151"
+    },
+    {
+      "qid": "dq_096",
+      "question_type": "retrievable",
+      "top_score": 2.321845054626465,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثامن — مادة 155–مادة 156"
+    },
+    {
+      "qid": "dq_097",
+      "question_type": "retrievable",
+      "top_score": 4.592794895172119,
+      "top_citation": "العمل — مادة 1"
+    },
+    {
+      "qid": "dq_098",
+      "question_type": "retrievable",
+      "top_score": 0.46173977851867676,
+      "top_citation": "قانون العمل الموحد — قسم 2 — الكتاب الثاني › الباب الثالث — مادة 43–مادة 44"
+    },
+    {
+      "qid": "dq_099",
+      "question_type": "retrievable",
+      "top_score": 6.29890251159668,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب السادس › الفصل الاول — مادة 95–مادة 96"
+    },
+    {
+      "qid": "dq_100",
+      "question_type": "retrievable",
+      "top_score": 3.365220069885254,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الثالث › الباب الثالث — مادة 137"
+    },
+    {
+      "qid": "dq_101",
+      "question_type": "retrievable",
+      "top_score": 3.9677350521087646,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب الرابع — مادة 178–مادة 179"
+    },
+    {
+      "qid": "dq_102",
+      "question_type": "retrievable",
+      "top_score": 3.063852310180664,
+      "top_citation": "قانون العمل الموحد — قسم 2 — الكتاب الخامس › الباب الرابع — مادة 219"
+    },
+    {
+      "qid": "dq_103",
+      "question_type": "retrievable",
+      "top_score": 4.330104827880859,
+      "top_citation": "العمل — مادة 1"
+    },
+    {
+      "qid": "dq_104",
+      "question_type": "retrievable",
+      "top_score": 3.269606590270996,
+      "top_citation": "جزء 2 — الفصل الرابع — مادة 66 — جزء 28/73"
+    },
+    {
+      "qid": "dq_105",
+      "question_type": "retrievable",
+      "top_score": 6.022478103637695,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب السابع — مادة 126"
+    },
+    {
+      "qid": "dq_106",
+      "question_type": "retrievable",
+      "top_score": 2.1811156272888184,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب الثالث — مادة 152–مادة 153"
+    },
+    {
+      "qid": "dq_108",
+      "question_type": "retrievable",
+      "top_score": 2.6302738189697266,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الخامس › الباب الرابع — مادة 217–مادة 218"
+    },
+    {
+      "qid": "dq_109",
+      "question_type": "retrievable",
+      "top_score": 3.6034152507781982,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الاول › الباب الاول — مادة 1"
+    },
+    {
+      "qid": "dq_110",
+      "question_type": "retrievable",
+      "top_score": 8.635292053222656,
+      "top_citation": "جزء 2 — الفصل الرابع — مادة 66 — جزء 28/73"
+    },
+    {
+      "qid": "dq_111",
+      "question_type": "retrievable",
+      "top_score": 2.231154203414917,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب الثالث — مادة 152–مادة 153"
+    },
+    {
+      "qid": "dq_112",
+      "question_type": "retrievable",
+      "top_score": 2.753767490386963,
+      "top_citation": "قانون التحكيم — قانون رقم 13 لسنة 1968 — الباب الخامس — مادة 40–مادة 41"
+    },
+    {
+      "qid": "dq_113",
+      "question_type": "retrievable",
+      "top_score": 5.557860851287842,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الخامس › الباب الرابع — مادة 217–مادة 218"
+    },
+    {
+      "qid": "dq_114",
+      "question_type": "retrievable",
+      "top_score": -1.3234672546386719,
+      "top_citation": "العمل — مادة 1"
+    },
+    {
+      "qid": "dq_115",
+      "question_type": "retrievable",
+      "top_score": 0.6153671741485596,
+      "top_citation": "عبء الاثبات — الطعن رقم 592 لسنة 34"
+    },
+    {
+      "qid": "dq_116",
+      "question_type": "retrievable",
+      "top_score": 4.925323486328125,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب السادس › الفصل الاول — مادة 83–مادة 84"
+    },
+    {
+      "qid": "dq_117",
+      "question_type": "retrievable",
+      "top_score": 2.056943893432617,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الثالث › الباب الاول — مادة 132–مادة 133"
+    },
+    {
+      "qid": "dq_118",
+      "question_type": "retrievable",
+      "top_score": 1.5144572257995605,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الرابع › الباب الرابع — مادة 176–مادة 177"
+    },
+    {
+      "qid": "dq_119",
+      "question_type": "retrievable",
+      "top_score": 3.305002212524414,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الخامس › الباب الرابع — مادة 217–مادة 218"
+    },
+    {
+      "qid": "dq_120",
+      "question_type": "retrievable",
+      "top_score": 4.472929954528809,
+      "top_citation": "قوانين_الأحوال_الشخصية — قسم 1 — الباب الاول — مادة 1"
+    },
+    {
+      "qid": "dq_121",
+      "question_type": "retrievable",
+      "top_score": -0.6371234655380249,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قانون رقم 13 لسنة 1986 — مادة 1"
+    },
+    {
+      "qid": "dq_122",
+      "question_type": "retrievable",
+      "top_score": -0.4983367919921875,
+      "top_citation": "قانون الاحوال الشخصية كاملة — قانون رقم 1 لسنة 2000 — الكتاب الرابع › الباب الخامس — مادة 3–مادة 4"
+    },
+    {
+      "qid": "dq_123",
+      "question_type": "retrievable",
+      "top_score": 5.237534523010254,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 126 لسنة 1951 (ج1) — الباب الثاني › الفصل السابع — مادة 4–مادة 5"
+    },
+    {
+      "qid": "dq_124",
+      "question_type": "retrievable",
+      "top_score": 2.291841983795166,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب الرابع — مادة 89"
+    },
+    {
+      "qid": "dq_125",
+      "question_type": "retrievable",
+      "top_score": 0.999591588973999,
+      "top_citation": "قانون الاحوال الشخصية — قسم 2 — مادة 8 — جزء 1/3"
+    },
+    {
+      "qid": "dq_126",
+      "question_type": "retrievable",
+      "top_score": 2.2718639373779297,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 71 لسنة 1946 (ج2) — الباب الاول › الفصل الاول — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_127",
+      "question_type": "retrievable",
+      "top_score": 2.4321341514587402,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 25 لسنة 1929 — الباب الرابع — مادة 11"
+    },
+    {
+      "qid": "dq_129",
+      "question_type": "retrievable",
+      "top_score": 1.1532707214355469,
+      "top_citation": "ثبوت النسب ونفيه — الكتاب الرابع — الطعن رقم 47 لسنة 55–الطعن رقم 124 لسنة 56"
+    },
+    {
+      "qid": "dq_130",
+      "question_type": "retrievable",
+      "top_score": 4.857748031616211,
+      "top_citation": "قانون الاحوال الشخصية كاملة — قسم 2 — الباب الرابع — مادة 18 مكرر ثانيا"
+    },
+    {
+      "qid": "dq_131",
+      "question_type": "retrievable",
+      "top_score": 2.5179357528686523,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 77 لسنة 1943 (ج2) — الباب الثاني — مادة 15–مادة 17"
+    },
+    {
+      "qid": "dq_132",
+      "question_type": "retrievable",
+      "top_score": 2.096292018890381,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 71 لسنة 1946 (ج2) — الباب الاول › الفصل الثالث — مادة 22–مادة 23"
+    },
+    {
+      "qid": "dq_136",
+      "question_type": "retrievable",
+      "top_score": 6.327578544616699,
+      "top_citation": "قوانين_الأحوال_الشخصية — قسم 11 — الكتاب الرابع › الباب الثالث › الفصل الاول — مادة 42–مادة 43"
+    },
+    {
+      "qid": "dq_137",
+      "question_type": "retrievable",
+      "top_score": 5.988518714904785,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 126 لسنة 1951 (ج3) — الكتاب الاول › الباب الاول › الفصل الثاني — مادة 47–مادة 49"
+    },
+    {
+      "qid": "dq_138",
+      "question_type": "retrievable",
+      "top_score": 3.164429187774658,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 126 لسنة 1951 (ج3) — الكتاب الاول › الباب الاول › الفصل الثاني — مادة 52–مادة 53"
+    },
+    {
+      "qid": "dq_139",
+      "question_type": "retrievable",
+      "top_score": 7.70091438293457,
+      "top_citation": "قانون الاحوال الشخصية كاملة — قانون رقم 77 لسنة 1949 — الكتاب الرابع › الباب الرابع — مادة 56–مادة 57"
+    },
+    {
+      "qid": "dq_140",
+      "question_type": "retrievable",
+      "top_score": 3.5256617069244385,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 126 لسنة 1951 (ج3) — الكتاب الاول › الباب الاول › الفصل الثاني — مادة 60–مادة 62"
+    },
+    {
+      "qid": "dq_141",
+      "question_type": "retrievable",
+      "top_score": 2.646061897277832,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 71 لسنة 1946 (ج2) — الباب الثاني › الفصل الرابع — مادة 67"
+    },
+    {
+      "qid": "dq_142",
+      "question_type": "retrievable",
+      "top_score": 2.988074541091919,
+      "top_citation": "قوانين_الأحوال_الشخصية — قانون رقم 71 لسنة 1946 (ج2) — الباب الثاني › الفصل الخامس — مادة 71–مادة 72"
+    },
+    {
+      "qid": "dq_144",
+      "question_type": "retrievable",
+      "top_score": 3.851957321166992,
+      "top_citation": "ألايجارات والبيوع — قانون رقم 49 لسنة 1977 (ج1) — الباب الاول › الفصل الاول — مادة 1"
+    },
+    {
+      "qid": "dq_145",
+      "question_type": "retrievable",
+      "top_score": 1.1043281555175781,
+      "top_citation": "قانون ايجار وبيع الاماكن — قسم 5 — الباب الثاني › الفصل الثالث — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_146",
+      "question_type": "retrievable",
+      "top_score": 2.8886475563049316,
+      "top_citation": "إيجار وبيع — قسم 2 — الباب السادس — مادة 27–مادة 28"
+    },
+    {
+      "qid": "dq_147",
+      "question_type": "retrievable",
+      "top_score": 2.0761470794677734,
+      "top_citation": "إمتداد عقد الإيجار — الباب الاول — الطعن رقم 2320 لسنة 55"
+    },
+    {
+      "qid": "dq_148",
+      "question_type": "retrievable",
+      "top_score": 4.169795036315918,
+      "top_citation": "إيجار وبيع الأماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الاول › الفصل الاول — مادة 1"
+    },
+    {
+      "qid": "dq_149",
+      "question_type": "retrievable",
+      "top_score": 1.1043281555175781,
+      "top_citation": "قانون ايجار وبيع الاماكن — قسم 5 — الباب الثاني › الفصل الثالث — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_150",
+      "question_type": "retrievable",
+      "top_score": 2.046266794204712,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 43 لسنة 1977 — الباب السادس — مادة 27–مادة 28"
+    },
+    {
+      "qid": "dq_151",
+      "question_type": "retrievable",
+      "top_score": 3.933840751647949,
+      "top_citation": "إيجار وبيع — قانون رقم 49 لسنة 1977 (ج1) — الباب الثاني › الفصل الرابع — مادة 48"
+    },
+    {
+      "qid": "dq_152",
+      "question_type": "retrievable",
+      "top_score": 3.5050835609436035,
+      "top_citation": "إيجار وبيع الأماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الاول › الفصل الاول — مادة 1"
+    },
+    {
+      "qid": "dq_153",
+      "question_type": "retrievable",
+      "top_score": 0.6948244571685791,
+      "top_citation": "قانون الايجارات — الباب الثاني › الفصل الثالث — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_154",
+      "question_type": "retrievable",
+      "top_score": 0.36716538667678833,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 43 لسنة 1977 — الباب السادس — مادة 27–مادة 28"
+    },
+    {
+      "qid": "dq_155",
+      "question_type": "retrievable",
+      "top_score": 3.3378686904907227,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الثاني › الفصل الرابع — مادة 48"
+    },
+    {
+      "qid": "dq_156",
+      "question_type": "retrievable",
+      "top_score": 2.188650608062744,
+      "top_citation": "قانون الايجارات — الباب الاول › الفصل الثاني — مادة 2"
+    },
+    {
+      "qid": "dq_157",
+      "question_type": "retrievable",
+      "top_score": 6.094640731811523,
+      "top_citation": "قانون ايجار وبيع الاماكن — قسم 5 — الباب الثاني › الفصل الاول — مادة 4–مادة 7"
+    },
+    {
+      "qid": "dq_158",
+      "question_type": "retrievable",
+      "top_score": 1.1043281555175781,
+      "top_citation": "قانون ايجار وبيع الاماكن — قسم 5 — الباب الثاني › الفصل الثالث — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_159",
+      "question_type": "retrievable",
+      "top_score": 2.0337982177734375,
+      "top_citation": "إيجار وبيع — قسم 5 — الباب الثالث — مادة 13–مادة 14"
+    },
+    {
+      "qid": "dq_160",
+      "question_type": "retrievable",
+      "top_score": 4.608810901641846,
+      "top_citation": "إيجار وبيع الأماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الاول › الفصل الاول — مادة 1"
+    },
+    {
+      "qid": "dq_161",
+      "question_type": "retrievable",
+      "top_score": 1.1043281555175781,
+      "top_citation": "قانون ايجار وبيع الاماكن — قسم 5 — الباب الثاني › الفصل الثالث — مادة 9–مادة 10"
+    },
+    {
+      "qid": "dq_162",
+      "question_type": "retrievable",
+      "top_score": 4.079144477844238,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 136 لسنة 1981 — الباب الاول › الفصل الاول — مادة 16"
+    },
+    {
+      "qid": "dq_163",
+      "question_type": "retrievable",
+      "top_score": 4.342583179473877,
+      "top_citation": "إيجار وبيع — قانون رقم 49 لسنة 1977 (ج2) — الباب الاول — مادة 26–مادة 27"
+    },
+    {
+      "qid": "dq_164",
+      "question_type": "retrievable",
+      "top_score": 3.8331375122070312,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الثاني › الفصل الرابع — مادة 42"
+    },
+    {
+      "qid": "dq_165",
+      "question_type": "retrievable",
+      "top_score": 5.210356712341309,
+      "top_citation": "عمل — قسم 2 — الكتاب الرابع — مادة 106–مادة 107"
+    },
+    {
+      "qid": "dq_166",
+      "question_type": "retrievable",
+      "top_score": 4.329847812652588,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث — مادة 335–مادة 336"
+    },
+    {
+      "qid": "dq_167",
+      "question_type": "retrievable",
+      "top_score": 5.623830318450928,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب السادس › الباب الاول — مادة 255–مادة 256"
+    },
+    {
+      "qid": "dq_168",
+      "question_type": "retrievable",
+      "top_score": 2.675231695175171,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 2 — الكتاب الاول › الباب السابع › الفصل الثالث — مادة 138–مادة 139"
+    },
+    {
+      "qid": "dq_169",
+      "question_type": "retrievable",
+      "top_score": 4.682816505432129,
+      "top_citation": "قانون الإثبات — قانون رقم 25 لسنة 1968 (ج2) — الكتاب الاول › الباب الثامن — مادة 150–مادة 151"
+    },
+    {
+      "qid": "dq_170",
+      "question_type": "retrievable",
+      "top_score": 2.439624547958374,
+      "top_citation": "قانون المرافعات المدنية والتجارية وفقاً لأحدث التعديلات — قسم 3 — الكتاب الاول › الباب الثالث › الفصل الاول — مادة 369–مادة 370"
+    },
+    {
+      "qid": "dq_171",
+      "question_type": "retrievable",
+      "top_score": 4.402365684509277,
+      "top_citation": "قانون ايجار وبيع الاماكن — قانون رقم 136 لسنة 1981 — الباب الاول › الفصل الاول — مادة 20"
+    },
+    {
+      "qid": "dq_172",
+      "question_type": "retrievable",
+      "top_score": 3.705618143081665,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الاول › الباب الخامس › الفصل الاول — مادة 59–مادة 60"
+    },
+    {
+      "qid": "oos_001",
+      "question_type": "out_of_scope",
+      "top_score": -1.4911491870880127,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث › الباب الثامن — مادة 316 مكررا"
+    },
+    {
+      "qid": "oos_002",
+      "question_type": "out_of_scope",
+      "top_score": -3.473227024078369,
+      "top_citation": "إيجار وبيع الأماكن — قانون رقم 49 لسنة 1977 (ج1) — الباب الاول › الفصل الثالث — مادة 24"
+    },
+    {
+      "qid": "oos_003",
+      "question_type": "out_of_scope",
+      "top_score": -2.9976601600646973,
+      "top_citation": "القانون المدني — قانون رقم 131 لسنة 1948 (ج2) — الكتاب الاول › الباب الخامس › الفصل الثالث — مادة 379–مادة 381"
+    },
+    {
+      "qid": "oos_004",
+      "question_type": "out_of_scope",
+      "top_score": -4.220346450805664,
+      "top_citation": "الإفلاس والصلح الواقى منه — الباب الخامس — جزء 3/46"
+    },
+    {
+      "qid": "oos_005",
+      "question_type": "out_of_scope",
+      "top_score": -1.9124467372894287,
+      "top_citation": "القانون المدني — قسم 2 — الكتاب الثاني › الباب الثالث › الفصل الثاني — مادة 695"
+    },
+    {
+      "qid": "oos_006",
+      "question_type": "out_of_scope",
+      "top_score": -1.447535514831543,
+      "top_citation": "دعوى الحضانة"
+    },
+    {
+      "qid": "oos_007",
+      "question_type": "out_of_scope",
+      "top_score": -3.251339912414551,
+      "top_citation": "اتفاقية فينا لقانون المعاهدات — الفصل الخامس — مادة 80–مادة 81"
+    },
+    {
+      "qid": "oos_008",
+      "question_type": "out_of_scope",
+      "top_score": -3.152895450592041,
+      "top_citation": "العمل — الفصل الاول — مادة 29"
+    },
+    {
+      "qid": "oos_009",
+      "question_type": "out_of_scope",
+      "top_score": -4.142744064331055,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثالث — مادة 204 مكررا–مادة 204 مكررا"
+    },
+    {
+      "qid": "oos_010",
+      "question_type": "out_of_scope",
+      "top_score": -5.284746170043945,
+      "top_citation": "عمل — قسم 3 — الكتاب الرابع › الباب الرابع — مادة 209"
+    },
+    {
+      "qid": "oos_011",
+      "question_type": "out_of_scope",
+      "top_score": -4.637256145477295,
+      "top_citation": "قانون البيئة — قانون رقم 48 لسنة 1982 — الباب الثالث › الفصل الاول › الفرع الاول — مادة 52"
+    },
+    {
+      "qid": "oos_012",
+      "question_type": "out_of_scope",
+      "top_score": -5.7155351638793945,
+      "top_citation": "قانون حماية الملكية الفكرية — جزء 22/59"
+    },
+    {
+      "qid": "oos_013",
+      "question_type": "out_of_scope",
+      "top_score": -5.205611228942871,
+      "top_citation": "الالتزامات والعقود التجارية — جزء 64/69"
+    },
+    {
+      "qid": "oos_014",
+      "question_type": "out_of_scope",
+      "top_score": -4.2328691482543945,
+      "top_citation": "الالتزامات والعقود التجارية — جزء 64/69"
+    },
+    {
+      "qid": "oos_015",
+      "question_type": "out_of_scope",
+      "top_score": -5.0565080642700195,
+      "top_citation": "طلاق — الطعن رقم 28 لسنة 48–الطعن رقم 54 لسنة 54"
+    },
+    {
+      "qid": "oos_016",
+      "question_type": "out_of_scope",
+      "top_score": -4.753514766693115,
+      "top_citation": "كود قانون المحاماة — جزء 14/32"
+    },
+    {
+      "qid": "oos_017",
+      "question_type": "out_of_scope",
+      "top_score": -2.4993367195129395,
+      "top_citation": "قانون العقــــوبات — قانون رقم 58 لسنة 1937 (ج1) — جزء 1/2"
+    },
+    {
+      "qid": "oos_018",
+      "question_type": "out_of_scope",
+      "top_score": -0.8248091340065002,
+      "top_citation": "قانون الايجارات — الباب الرابع — مادة 18 — جزء 2/3"
+    },
+    {
+      "qid": "oos_019",
+      "question_type": "out_of_scope",
+      "top_score": -4.528355121612549,
+      "top_citation": "قانون العمل الموحد — قانون رقم 12 لسنة 2003 — الكتاب الثاني › الباب الاول — مادة 11"
+    },
+    {
+      "qid": "oos_020",
+      "question_type": "out_of_scope",
+      "top_score": -3.589292526245117,
+      "top_citation": "قانون رقم 12 لسنة 2003بإصدار قانون العمل المصرى 1 — الكتاب الاول › الباب الثالث — مادة 34"
+    },
+    {
+      "qid": "oos_021",
+      "question_type": "out_of_scope",
+      "top_score": -3.1394762992858887,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني — مادة 324 مكررا–مادة 325"
+    },
+    {
+      "qid": "oos_022",
+      "question_type": "out_of_scope",
+      "top_score": -6.986875534057617,
+      "top_citation": "قانون العقــــوبات — قسم 15 — الكتاب الثاني › الباب العاشر — مادة 346–مادة 352"
+    },
+    {
+      "qid": "oos_023",
+      "question_type": "out_of_scope",
+      "top_score": -5.3462114334106445,
+      "top_citation": "رسوم جمركية — الطعن رقم 147 لسنة 11"
+    },
+    {
+      "qid": "oos_024",
+      "question_type": "out_of_scope",
+      "top_score": -5.135663986206055,
+      "top_citation": "ألايجارات والبيوع — قانون رقم 49 لسنة 1977 (ج1) — الباب الرابع › الفصل الاول — مادة 70"
+    },
+    {
+      "qid": "oos_025",
+      "question_type": "out_of_scope",
+      "top_score": -0.6101503372192383,
+      "top_citation": "الفوائد المركبة — الطعن رقم 739 لسنة 48"
+    },
+    {
+      "qid": "oos_026",
+      "question_type": "out_of_scope",
+      "top_score": -5.642707824707031,
+      "top_citation": "السلطة التأديبية لصاحب العمل في — جزء 22/27"
+    },
+    {
+      "qid": "oos_027",
+      "question_type": "out_of_scope",
+      "top_score": -4.902781963348389,
+      "top_citation": "اللائحة التنفيذية لقانون مكافحة غسيل الأموال — جزء 9/16"
+    },
+    {
+      "qid": "oos_028",
+      "question_type": "out_of_scope",
+      "top_score": -7.585564136505127,
+      "top_citation": "حمـاية العلامـات التجارية عبر الانترنت — الباب الثاني › الفصل الاول — مادة 711 — جزء 47/48"
+    },
+    {
+      "qid": "oos_029",
+      "question_type": "out_of_scope",
+      "top_score": -0.6912873983383179,
+      "top_citation": "الاختصاص الاقليمى — الطعن رقم 671 لسنة 56 — جزء 1/2"
+    },
+    {
+      "qid": "oos_030",
+      "question_type": "out_of_scope",
+      "top_score": -4.946475982666016,
+      "top_citation": "اتفاقية حقوق الأشخاص ذوي الإعاقة — مادة 48–مادة 49"
+    },
+    {
+      "qid": "oos_031",
+      "question_type": "out_of_scope",
+      "top_score": -1.1430209875106812,
+      "top_citation": "القرارات الوزارية الخاصة بالجمارك — قانون رقم 155 لسنة 2002 — الفصل الخامس — مادة 17 — جزء 1/4"
+    },
+    {
+      "qid": "oos_032",
+      "question_type": "out_of_scope",
+      "top_score": -3.180626392364502,
+      "top_citation": "جزء 4 — الكتاب الرابع › الباب الاول — الطعن رقم 1374 لسنة 30 — جزء 23/23"
+    },
+    {
+      "qid": "oos_033",
+      "question_type": "out_of_scope",
+      "top_score": -1.2621173858642578,
+      "top_citation": "رسوم القضائيه — قسم 11 — الباب الاول › الفصل الاول — مادة 9–مادة 10"
+    },
+    {
+      "qid": "oos_034",
+      "question_type": "out_of_scope",
+      "top_score": -4.045567512512207,
+      "top_citation": "قانون المحاماة — قانون رقم 47 لسنة 1973 (ج1) — الباب الاول › الفصل الثالث — مادة 21–مادة 22"
+    }
+  ]
+}

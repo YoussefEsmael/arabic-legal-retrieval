@@ -1,0 +1,23 @@
+# Build context hygiene: without this, `docker build` uploads ~1.2GB of indexes
+# and ~200MB of processed chunks before the first layer runs. Both are mounted
+# as volumes at runtime instead.
+indexes/
+data/raw/
+data/processed/
+backup_pre_hygiene/
+*_backup_*/
+*.faiss
+*.npy
+
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.egg-info/
+
+# Generated artefacts — the image does not need them, and they change often
+# enough to bust the cache on every rebuild.
+reports/
+results/

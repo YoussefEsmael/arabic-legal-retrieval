@@ -1,0 +1,35 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Eval slice: 33 questions (eval_set.jsonl)
+
+Building shared candidate pools (top-30) ...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 391/391 [00:00<00:00, 6983.39it/s]
+  done in 27s
+
+[none]
+  recall@1=0.576  recall@5=0.727  MRR@10=0.645  0ms/query
+
+[bge-reranker-base]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3424.42it/s]
+  loaded in 6.6s (device=cuda, fp16=False)
+  recall@1=0.424  recall@5=0.758  MRR@10=0.561  1155ms/query
+
+[Mizan-Rerank-v1]
+
+Loading weights:   0%|          | 0/138 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 138/138 [00:00<00:00, 2802.24it/s]
+  loaded in 3.5s (device=cuda, fp16=False)
+  recall@1=0.455  recall@5=0.758  MRR@10=0.582  1730ms/query
+
+[Namaa-ARA-Reranker-V1]
+
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 205/393 [00:00<00:00, 2047.54it/s]
+Loading weights: 100%|██████████| 393/393 [00:00<00:00, 3234.62it/s]
+  loaded in 7.9s (device=cuda, fp16=False)
+  recall@1=0.727  recall@5=0.909  MRR@10=0.804  4108ms/query
+
+-> C:\Users\yossef\Desktop\trial3\reports\reranker_comparison.md

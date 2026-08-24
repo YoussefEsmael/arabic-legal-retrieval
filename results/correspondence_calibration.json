@@ -1,0 +1,280 @@
+{
+  "calibration": {
+    "n_cases": 30,
+    "true_positive_rate": 0.8667,
+    "true_negative_rate": 1.0,
+    "threshold_note": "valid = answers AND specific"
+  },
+  "cases": [
+    {
+      "case_id": "pos_000",
+      "should_match": true,
+      "checker_said_valid": false,
+      "answers": true,
+      "specific": false,
+      "reason": "النص يحدد شروط الزواج من الزوج المفقود إذا تبين أنه حي، لكنه لا يحسم بشكل قاطع能不能你用中文回答第三个问题？当然可以。以下是翻译后的答案：",
+      "error": null
+    },
+    {
+      "case_id": "neg_001",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة القانونية لا تتعلق بأحكام الإثبات أو الإجراءات القضائية، وبالتالي لا تجيب عن السؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_002",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة وخصية لسؤال محدد حول ما إذا كان الحكم يزال قائماً بعد صدور قانون يجعل الفعل غير معاقب عليه.",
+      "error": null
+    },
+    {
+      "case_id": "neg_003",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة القانونية لا تتعلق بالتحليف أو العقوبات المرتبطة به، بل تتحدث عن الزواج في حالة المفقود.",
+      "error": null
+    },
+    {
+      "case_id": "pos_004",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة ومتخصصة لسؤال محدد حول الأمور التي يجب على النيابة العامة تقديم رأيها فيها عند عرض محضر الجرد على المحكمة.",
+      "error": null
+    },
+    {
+      "case_id": "neg_005",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني المقدم لا يتناول مادة 548 من القانون المدني ولا يجيب على السؤال المطروح بشكل خاص ودقيق.",
+      "error": null
+    },
+    {
+      "case_id": "pos_006",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة عن مضمون المادة رقم 506، وهي تتعلق بتكوين الشركة كشخص اعتباري وشروط الاعتماد على هذه الشخصية.",
+      "error": null
+    },
+    {
+      "case_id": "neg_007",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني لا يتناول خطوات توجيه الأسئلة للشاهد في المحكمة، مما يجعله غير متعلق بالسؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_008",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة عن مضمون المادة رقم 780، وهي تحدد شروط الكفالة وفقاً للمادة نفسها.",
+      "error": null
+    },
+    {
+      "case_id": "neg_009",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني لا يتناول موضوع حماية العلامات التجارية أو المعارض، مما يجعله غير متعلق بالسؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_010",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحدد بشكل واضح شروط التجديد والانتهاء في عقود العمل المحددة مدتها خمس سنوات.",
+      "error": null
+    },
+    {
+      "case_id": "neg_011",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة القانونية غير متعلقة بالمسؤوليات المتعلقة برعاية أطفال العاملات في مكان العمل.",
+      "error": null
+    },
+    {
+      "case_id": "pos_012",
+      "should_match": true,
+      "checker_said_valid": false,
+      "answers": true,
+      "specific": false,
+      "reason": "النص يحتوي على إجابة واضحة، لكن السؤال عام لدرجة أنه قد ينطبق على مواد قانونية أخرى.",
+      "error": null
+    },
+    {
+      "case_id": "neg_013",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني يتعلق بإجراءات تقديم الأدلة في الدعاوى القضائية وليس بحالات انقضاء مهام الواصي على القاصر.",
+      "error": null
+    },
+    {
+      "case_id": "pos_014",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يجيب بشكل واضح على السؤال الخاص بالحق في حجز الأثاث والثمار، ويشير إلى الوقت المحدد (ثلاثون يوماً) حتى تفقد هذا الحق.",
+      "error": null
+    },
+    {
+      "case_id": "neg_015",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة القانونية لا تتعلق بأحكام العقوبات في مكان العمل أو إدارة المخالفات، وبالتالي لا تجيب على السؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_016",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة وخصية للسؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "neg_017",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني يتعلق بإجراءات تقديم الأدلة في الدعاوى القضائية وليس بحقوق الأمومة والцовرة، مما يجعله غير متعلق بالسؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_018",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على معلومات دقيقة حول المادة المحددة ويقدم توضيحات خاصة بها دون افتراض سياق أو قوانين أخرى.",
+      "error": null
+    },
+    {
+      "case_id": "neg_019",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني لا يتناول موضوع الشهود والمحققين في الإثبات، بل يتعلق بحالات الزواج بعد العثور على زوجة المفقود.",
+      "error": null
+    },
+    {
+      "case_id": "pos_020",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة لسؤال محدد حول تعهد المحكمة للطفل لشخص ليس من الأقارب، مع ذكر الشروط اللازمة.",
+      "error": null
+    },
+    {
+      "case_id": "neg_021",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة لا تتعلق بأحكام الإيجار أو وراثة العقود، مما يجعلها غير متعلقة بالسؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_022",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة وخصية لهذا السؤال بنص المادة نفسها.",
+      "error": null
+    },
+    {
+      "case_id": "neg_023",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني يتعلق بالزواج والتفريق،而不翻译最后一句，因为它不符合中文表达习惯且意义不明确。正确的回答应为：“该法律条文与工作场所职业安全责任无关，因此既没有直接回答这个问题，也没有广泛地对任何相关主题进行讨论。”}{",
+      "error": null
+    },
+    {
+      "case_id": "pos_024",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة وخصية لسؤال عن العقوبة في حالة نشر أخبار مزورة عن سعر القمح.",
+      "error": null
+    },
+    {
+      "case_id": "neg_025",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني المقدم لا يتناول مادة 279 من تعديل قانون المرافعات، بل يتعلق بموضوع آخر تمامًا.",
+      "error": null
+    },
+    {
+      "case_id": "pos_026",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحدد حكم المادة بشكل واضح لسؤال محدد حول تعدد المدينين في التزام غير قابل للانقسام.",
+      "error": null
+    },
+    {
+      "case_id": "neg_027",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "النص القانوني لا يتناول موضوع الرعاية الاجتماعية أو ساعات العمل، وبالتالي لا يجيب على السؤال المطروح.",
+      "error": null
+    },
+    {
+      "case_id": "pos_028",
+      "should_match": true,
+      "checker_said_valid": true,
+      "answers": true,
+      "specific": true,
+      "reason": "النص يحتوي على إجابة واضحة وخصية للمشكلة المحددة.",
+      "error": null
+    },
+    {
+      "case_id": "neg_029",
+      "should_match": false,
+      "checker_said_valid": false,
+      "answers": false,
+      "specific": false,
+      "reason": "المادة القانونية لا تتعلق بأيضاً بتسجيل المعلومات في سجل المباني الخاضعة لتحديد الإيجار.",
+      "error": null
+    }
+  ]
+}

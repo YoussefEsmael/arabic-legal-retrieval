@@ -1,0 +1,7 @@
+# Normalise line endings so the repo is identical on Windows and Linux.
+* text=auto eol=lf
+*.png binary
+*.npy binary
+*.faiss binary
+*.parquet binary
+*.npz binary

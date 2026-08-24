@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بحث في القانون المصري — Arabic Legal RAG</title>
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1a1a19; --muted: #6b6b68; --line: #e3e3e0;
+    --card: #fff; --accent: #7c4a2d; --ok: #2f6b4f; --warn: #8a5a00;
+    --code: #f4f3f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17171a; --fg: #e8e8e6; --muted: #9a9a97; --line: #2e2e33;
+      --card: #1e1e22; --accent: #d99a6c; --ok: #6cc39a; --warn: #d8a341;
+      --code: #24242a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 system-ui, "Segoe UI", Tahoma, sans-serif;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 28px 20px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .sub a { color: var(--accent); }
+  form { display: flex; gap: 10px; margin: 20px 0 6px; }
+  input[type=text] {
+    flex: 1; padding: 13px 15px; font-size: 16px; font-family: inherit;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: var(--card); color: var(--fg);
+  }
+  input[type=text]:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button {
+    padding: 13px 22px; font-size: 15px; font-family: inherit; font-weight: 600;
+    border: 0; border-radius: 10px; background: var(--accent); color: #fff;
+    cursor: pointer;
+  }
+  button:disabled { opacity: .5; cursor: default; }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .examples button {
+    background: transparent; color: var(--muted); border: 1px solid var(--line);
+    font-weight: 400; font-size: 13px; padding: 6px 12px; border-radius: 20px;
+  }
+  .status { color: var(--muted); font-size: 13px; min-height: 20px; margin: 10px 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 18px 20px; margin-bottom: 16px;
+  }
+  .answer { font-size: 17px; white-space: pre-wrap; min-height: 24px; }
+  .refused { color: var(--warn); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em;
+       color: var(--muted); margin: 26px 0 12px; font-weight: 600; }
+  .src { border: 1px solid var(--line); border-radius: 10px;
+         padding: 14px 16px; margin-bottom: 10px; background: var(--card); }
+  .cite { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+  .rank { display: inline-block; min-width: 22px; height: 22px; line-height: 22px;
+          text-align: center; border-radius: 6px; background: var(--code);
+          color: var(--muted); font-size: 12px; margin-left: 8px; }
+  .txt { font-size: 14.5px; color: var(--fg); }
+  .scores { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 14px;
+            font-size: 12px; color: var(--muted); font-family: ui-monospace, monospace; }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 5px;
+           background: var(--code); color: var(--muted); }
+  .badge.cur { color: var(--ok); }
+  .meta { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  footer { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px;
+           font-size: 12.5px; color: var(--muted); }
+  footer ul { padding-right: 18px; margin: 8px 0 0; }
+  code { background: var(--code); padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>بحث في القانون المصري</h1>
+    <div class="sub">
+      استرجاع هجين فوق نصوص قانونية مصرية — كل إجابة مشفوعة بمصادرها.
+      &nbsp;·&nbsp; <a href="/docs">API</a>
+      &nbsp;·&nbsp; <a href="/config">measured accuracy</a>
+    </div>
+  </header>
+
+  <form id="f">
+    <input type="text" id="q" placeholder="اكتب سؤالك القانوني هنا…" autocomplete="off">
+    <button id="go" type="submit">اسأل</button>
+  </form>
+  <div class="examples" id="ex"></div>
+
+  <div class="status" id="status"></div>
+
+  <div class="card">
+    <div class="answer" id="answer">…</div>
+    <div class="meta" id="meta"></div>
+  </div>
+
+  <div id="srcwrap" hidden>
+    <h2>المصادر — النص القانوني المسترجَع</h2>
+    <div id="sources"></div>
+  </div>
+
+  <footer>
+    <strong>حدود النظام</strong>
+    <ul>
+      <li>المادة الصحيحة تأتي أولاً في ٧٧٪ من الحالات، وتظهر ضمن المصادر الخمسة في ٩٠٪.</li>
+      <li>نحو سُدس العبارات المولَّدة قد لا يكون مدعوماً بالنص المستشهد به — <strong>اعتمد على المصادر لا على الصياغة</strong>.</li>
+      <li>النظام يرفض الإجابة عندما تكون الثقة دون الحد المعاير.</li>
+      <li>هذا ليس استشارة قانونية.</li>
+    </ul>
+  </footer>
+</div>
+
+<script>
+const EXAMPLES = [
+  "ما هي عقوبة السرقة بالإكراه؟",
+  "ما هي حقوق العامل عند إنهاء عقد العمل؟",
+  "متى يسقط الحق في رفع الدعوى الجنائية؟",
+  "ما هي شروط صحة عقد الزواج؟",
+];
+const $ = (id) => document.getElementById(id);
+
+EXAMPLES.forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = t;
+  b.onclick = () => { $("q").value = t; $("f").requestSubmit(); };
+  $("ex").appendChild(b);
+});
+
+function renderSources(list) {
+  const box = $("sources");
+  box.innerHTML = "";
+  list.forEach(s => {
+    const d = document.createElement("div");
+    d.className = "src";
+    // Scores are shown because a ranking you cannot inspect is a ranking you
+    // cannot check. Seeing the two arms disagree is often the explanation.
+    const parts = [`rerank ${s.score.toFixed(2)}`];
+    if (s.dense_score != null) parts.push(`dense ${s.dense_score.toFixed(3)}`);
+    if (s.bm25_score != null) parts.push(`bm25 ${s.bm25_score.toFixed(2)}`);
+    const edition = s.is_current_edition === true
+      ? '<span class="badge cur">النسخة السارية</span>'
+      : (s.is_current_edition === false
+          ? '<span class="badge">نسخة سابقة</span>' : "");
+    d.innerHTML =
+      `<div class="cite"><span class="rank">${s.rank}</span> ${esc(s.citation)} ${edition}</div>` +
+      `<div class="txt">${esc(s.text)}</div>` +
+      `<div class="scores">${parts.map(esc).join(" · ")}</div>`;
+    box.appendChild(d);
+  });
+  $("srcwrap").hidden = list.length === 0;
+}
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g,
+  c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+$("f").onsubmit = async (e) => {
+  e.preventDefault();
+  const question = $("q").value.trim();
+  if (question.length < 3) return;
+
+  $("go").disabled = true;
+  $("answer").textContent = "";
+  $("answer").className = "answer";
+  $("meta").textContent = "";
+  $("srcwrap").hidden = true;
+  $("status").textContent = "جارٍ البحث…";
+  const t0 = performance.now();
+  let firstToken = null;
+
+  try {
+    const res = await fetch("/query/stream", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+
+    // Manual SSE parse: EventSource cannot issue a POST.
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const frames = buf.split("\n\n");
+      buf = frames.pop();
+      for (const frame of frames) {
+        const ev = /event: (.*)/.exec(frame)?.[1];
+        const raw = /data: ([\s\S]*)/.exec(frame)?.[1];
+        if (!ev || raw == null) continue;
+        const data = JSON.parse(raw);
+        if (ev === "status") {
+          $("status").textContent = { route: "تحديد نوع السؤال…",
+            retrieve: "جارٍ استرجاع النصوص…", generate: "جارٍ صياغة الإجابة…"
+          }[data] || data;
+        } else if (ev === "sources") {
+          renderSources(data);
+          $("status").textContent =
+            `المصادر جاهزة بعد ${((performance.now() - t0) / 1000).toFixed(1)} ث`;
+        } else if (ev === "token") {
+          if (firstToken === null) firstToken = (performance.now() - t0) / 1000;
+          $("answer").textContent += data;
+        } else if (ev === "done") {
+          const secs = ((performance.now() - t0) / 1000).toFixed(1);
+          if (data.refused) {
+            $("answer").className = "answer refused";
+            if (!$("answer").textContent) $("answer").textContent = data.answer;
+          }
+          $("status").textContent = "";
+          $("meta").textContent =
+            `${secs} ث` +
+            (firstToken !== null ? ` · أول كلمة بعد ${firstToken.toFixed(1)} ث` : "") +
+            (data.gate?.top_score != null
+              ? ` · ثقة ${data.gate.top_score.toFixed(2)}` : "");
+        } else if (ev === "error") {
+          throw new Error(data);
+        }
+      }
+    }
+  } catch (err) {
+    $("status").textContent = "";
+    $("answer").className = "answer refused";
+    $("answer").textContent = "تعذّر إتمام الطلب: " + err.message;
+  } finally {
+    $("go").disabled = false;
+  }
+};
+</script>
+</body>
+</html>

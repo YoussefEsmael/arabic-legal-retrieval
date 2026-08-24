@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Generated artefacts — reproducible from scripts/
+data/raw/
+data/processed/
+indexes/
+*.faiss
+*.npy
+
+# Working snapshots taken before destructive index operations. Two of these are
+# ~86MB JSONL files, over GitHub's 50MB warning and close to its 100MB hard
+# limit — and they are reproducible by re-running the pipeline, so they are
+# local safety nets, not history.
+backup_pre_hygiene/
+*_backup_*/
+
+# Keep: hand-written eval set, eval results, reports
+!data/eval/
+!results/
+!reports/

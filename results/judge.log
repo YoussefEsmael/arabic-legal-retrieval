@@ -1,0 +1,11 @@
+Built 24 calibration cases (12 faithful, 12 corrupted)
+Running judge ...
+
+  detection recall (catches corrupted answers): 75%
+  false-flag rate (wrongly flags faithful answers): 17%
+    actor_swap     100% caught
+    fabrication    50% caught
+    negation       100% caught
+    number_swap    50% caught
+
+  -> C:\Users\yossef\Desktop\trial3\reports\judge_validation.md
